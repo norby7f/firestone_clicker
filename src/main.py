@@ -20,7 +20,7 @@ from PIL import Image, ImageTk
 
 import expeditions
 import navigation
-from game_window import GameWindow, find_game
+from game_window import GameLost, GameWindow, find_game
 
 HOTKEY_MODS = 0x0002 | 0x0001 | 0x4000  # MOD_CONTROL | MOD_ALT | MOD_NOREPEAT
 # Global shortcuts: id -> (virtual key, label, event sent to the UI thread)
@@ -53,6 +53,7 @@ MAIN_MIN_WIDTH = 384
 STATUS_FINDING = "#f1c40f"  # yellow
 STATUS_FOUND = "#2ecc40"  # green
 STATUS_NOT_FOUND = "#e74c3c"  # red
+GAME_KINDS = {"native": "Steam window", "browser": "browser"}  # GameWindow.kind -> status bar wording
 STATUS_MAX_CHARS = 52  # status bar text is one line; longer messages get truncated
 STATUS_TICK_MS = 250  # how often the Status section's countdowns refresh
 
@@ -269,6 +270,11 @@ class App:
         if self.game is None:
             self.set_game_status(STATUS_NOT_FOUND, "Position: game not found yet")
             return
+        try:
+            self.game.refresh()  # the window may have moved since detection
+        except GameLost as e:
+            self.set_game_status(STATUS_NOT_FOUND, f"Position: {e}")
+            return
         fx, fy = self.game.fraction(*pyautogui.position())
         text = f"[{fx:.3f}, {fy:.3f}]"
         self.root.clipboard_clear()
@@ -400,7 +406,11 @@ class App:
             self.set_game_status(STATUS_NOT_FOUND, "Game not found (Battle Pass/Events icon hidden?)")
         else:
             l, t, r, b = game.canvas
-            self.set_game_status(STATUS_FOUND, f"Game found: {r - l}x{b - t} canvas at ({l}, {t})")
+            where = GAME_KINDS.get(game.kind, "window")
+            if game.kind == "native" and not game.aspect_ok:  # button positions assume 16:9
+                self.set_game_status(STATUS_FINDING, f"Found {where}, but {r - l}x{b - t} isn't 16:9")
+            else:
+                self.set_game_status(STATUS_FOUND, f"Found in {where}: {r - l}x{b - t} at ({l}, {t})")
 
     def build_alchemist(self, frame: ttk.Frame):
         self.alchemist: dict[str, tk.BooleanVar] = {}
