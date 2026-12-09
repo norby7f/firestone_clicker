@@ -156,16 +156,17 @@ def check(game: GameWindow, cfg: navigation.NavConfig, start: bool = True) -> Ex
     missing = [b for b in OPEN + CLOSE if b not in cfg.buttons]
     if missing:
         raise ValueError(f"navigation.toml is missing button(s): {', '.join(missing)}")
-    box = game.point(*POPUP[:2]) + game.point(*POPUP[2:])  # screen coordinates
-    scale = OCR_CANVAS_WIDTH / max(1, game.canvas[2] - game.canvas[0])
-
-    def grab() -> Image.Image:
-        shot = ImageGrab.grab(bbox=box, all_screens=True)  # bbox is in screen coordinates
-        return shot.resize((round(shot.width * scale), round(shot.height * scale)), Image.LANCZOS)
-
     with navigation.mouse_lock:
         cursor = pyautogui.position()
         try:
+            game.prepare()  # bring it to the front and follow moves/resizes; raises GameLost
+            box = game.point(*POPUP[:2]) + game.point(*POPUP[2:])  # screen coordinates
+            scale = OCR_CANVAS_WIDTH / max(1, game.canvas[2] - game.canvas[0])
+
+            def grab() -> Image.Image:
+                shot = ImageGrab.grab(bbox=box, all_screens=True)  # bbox is in screen coordinates
+                return shot.resize((round(shot.width * scale), round(shot.height * scale)), Image.LANCZOS)
+
             navigation.click_buttons(game, cfg, OPEN)
             status = read_popup(grab())
             if start and status.start_button:

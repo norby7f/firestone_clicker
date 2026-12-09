@@ -1,7 +1,8 @@
 """Click through the game's screens using fixed button positions from config/navigation.toml.
 
 Positions are fractions of the game canvas (see GameWindow.point), so no image matching is needed
-per click: the canvas is located once (game detection) and every button is computed from it.
+per click: the canvas is located once (game detection), kept up to date by GameWindow.prepare() at the
+start of each click sequence, and every button is computed from it.
 """
 import threading
 import time
@@ -62,6 +63,7 @@ def run_route(game: GameWindow, cfg: NavConfig, route: str):
     with mouse_lock:
         start = pyautogui.position()
         try:
+            game.prepare()  # bring it to the front and follow moves/resizes; raises GameLost
             click_buttons(game, cfg, cfg.routes[route])
         finally:
             pyautogui.moveTo(*start)
