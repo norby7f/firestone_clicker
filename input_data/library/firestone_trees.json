@@ -1,0 +1,5855 @@
+{
+  "title": "Library - Firestone research trees",
+  "info": [
+    "Firestone research has a timer; two researches can run at once after unlocking the second research slot.",
+    "There are 21 fixed trees. After tree 21, trees A, B, C repeat cyclically (A = 22, 25, 28...; B = 23, 26, 29...; C = 24, 27, 30...), with research duration increasing by 1 hour per tree.",
+    "A tree must be fully completed before the next one unlocks. Within a tree, each column unlocks once the previous column's research(es) have the listed number of levels.",
+    "Effects marked additive (*) add flat percentage per level; the others are the total multiplier at max level."
+  ],
+  "caveat": "Source: Firestone Idle RPG fandom wiki (community-maintained, fetched 2026-11-20); the game client does not contain tree layouts (they come from the server). Values may lag behind game updates. Some wiki pages still use older research names; those were mapped to the current in-game names (original name kept in `wiki_name`).",
+  "renamed_researches": {
+    "weaklings": "Weak enemy",
+    "expose weakness": "Weak boss",
+    "trainer skills": "Intense training",
+    "expeditioner": "Mission planning",
+    "firestone finder": "Prestigious"
+  },
+  "trees": [
+    {
+      "tree": "1",
+      "applies_to_trees": "1",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_1",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 50,
+              "effect_at_max": "33%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 50,
+              "effect_at_max": "33%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 50,
+              "effect_at_max": "33%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            }
+          ],
+          "unlock_requirement": "1 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Fist fight",
+              "description": "Increases all attributes of melee heroes",
+              "max_level": 30,
+              "effect_at_max": "25%",
+              "additive": false,
+              "image": "fist_fight.png",
+              "wiki_icon": "MeleeHeroes.png"
+            },
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 30,
+              "effect_at_max": "25%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            },
+            {
+              "name": "Projectiles",
+              "description": "Increases all attributes of ranged and spellcaster heroes",
+              "max_level": 30,
+              "effect_at_max": "25%",
+              "additive": false,
+              "image": "projectiles.png",
+              "wiki_icon": "Projectiles.png"
+            }
+          ],
+          "unlock_requirement": "4 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases gold earnings",
+              "max_level": 25,
+              "effect_at_max": "20%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            }
+          ],
+          "unlock_requirement": "4 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Critical loot Bonus",
+              "description": "Increases the gold earnings on critical loot",
+              "max_level": 30,
+              "effect_at_max": "10%",
+              "additive": true,
+              "image": "critical_loot_bonus.png",
+              "wiki_icon": "CriticalLootBonus.png"
+            },
+            {
+              "name": "Critical loot Chance",
+              "description": "Increases the chance for critical loot",
+              "max_level": 20,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "critical_loot_chance.png",
+              "wiki_icon": "CriticalLootChance.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Weak enemy",
+              "wiki_name": "Weaklings",
+              "description": "Reduces health of all non-boss enemies",
+              "max_level": 15,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_enemy.png",
+              "wiki_icon": "EnemyHealthDecrease.png"
+            },
+            {
+              "name": "Weak boss",
+              "wiki_name": "Expose Weakness",
+              "description": "Reduces health of all boss enemies",
+              "max_level": 15,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_boss.png",
+              "wiki_icon": "BossHealthDecrease.png"
+            }
+          ],
+          "unlock_requirement": "4 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Medal of honor",
+              "description": "Increases the honor effect",
+              "max_level": 12,
+              "effect_at_max": "0.25%",
+              "additive": true,
+              "image": "medal_of_honor.png",
+              "wiki_icon": "MedalofHonor.png"
+            },
+            {
+              "name": "Prestigious",
+              "wiki_name": "Firestone Finder",
+              "description": "Increases the firestones you find",
+              "max_level": 20,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "prestigious.png",
+              "wiki_icon": "FirestoneFinder.png"
+            }
+          ],
+          "unlock_requirement": "5 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Intense training",
+              "wiki_name": "Trainer Skills",
+              "description": "Reduces the training cooldown of all guardians",
+              "max_level": 25,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "intense_training.png",
+              "wiki_icon": "TrainerSkills.png"
+            },
+            {
+              "name": "Skip wave",
+              "description": "Increases the chance to skip a wave",
+              "max_level": 25,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "skip_wave.png",
+              "wiki_icon": "SkipWave.png"
+            },
+            {
+              "name": "Mission planning",
+              "wiki_name": "Expeditioner",
+              "description": "Reduces duration of all world map missions",
+              "max_level": 20,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "mission_planning.png",
+              "wiki_icon": "Expeditioner.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 15 minutes for level 1 and increases gradually over the next 30 levels up to 3 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "4m"
+          },
+          {
+            "level": "2",
+            "duration": "5m"
+          },
+          {
+            "level": "3",
+            "duration": "10m"
+          },
+          {
+            "level": "4",
+            "duration": "20m"
+          },
+          {
+            "level": "5",
+            "duration": "35m"
+          },
+          {
+            "level": "6",
+            "duration": "1h"
+          },
+          {
+            "level": "7",
+            "duration": "1h 5m"
+          },
+          {
+            "level": "8",
+            "duration": "1h 10m"
+          },
+          {
+            "level": "9",
+            "duration": "1h 15m"
+          },
+          {
+            "level": "10",
+            "duration": "1h 20m"
+          },
+          {
+            "level": "11",
+            "duration": "1h 25m"
+          },
+          {
+            "level": "12",
+            "duration": "1h 30m"
+          },
+          {
+            "level": "13",
+            "duration": "1h 35m"
+          },
+          {
+            "level": "14",
+            "duration": "1h 40m"
+          },
+          {
+            "level": "15",
+            "duration": "1h 45m"
+          },
+          {
+            "level": "16",
+            "duration": "1h 50m"
+          },
+          {
+            "level": "17",
+            "duration": "1h 55m"
+          },
+          {
+            "level": "18",
+            "duration": "2h"
+          },
+          {
+            "level": "19",
+            "duration": "2h 5m"
+          },
+          {
+            "level": "20",
+            "duration": "2h 10m"
+          },
+          {
+            "level": "21",
+            "duration": "2h 15m"
+          },
+          {
+            "level": "22",
+            "duration": "2h 20m"
+          },
+          {
+            "level": "23",
+            "duration": "2h 25m"
+          },
+          {
+            "level": "24",
+            "duration": "2h 30m"
+          },
+          {
+            "level": "25",
+            "duration": "2h 35m"
+          },
+          {
+            "level": "26",
+            "duration": "2h 40m"
+          },
+          {
+            "level": "27",
+            "duration": "2h 45m"
+          },
+          {
+            "level": "28",
+            "duration": "2h 50m"
+          },
+          {
+            "level": "29",
+            "duration": "2h 55m"
+          },
+          {
+            "level": "30+",
+            "duration": "3h"
+          }
+        ]
+      },
+      "total_time_2_slots": "16 days 11 hours 50 minutes"
+    },
+    {
+      "tree": "2",
+      "applies_to_trees": "2",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_2",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Skip stage",
+              "description": "Increases the chance to skip a stage",
+              "max_level": 20,
+              "effect_at_max": "0.3%",
+              "additive": true,
+              "image": "skip_stage.png",
+              "wiki_icon": "SkipStage.png"
+            },
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 50,
+              "effect_at_max": "25%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            },
+            {
+              "name": "Prestigious",
+              "wiki_name": "Firestone Finder",
+              "description": "Increases the firestones you find",
+              "max_level": 40,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "prestigious.png",
+              "wiki_icon": "FirestoneFinder.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Powerless enemy",
+              "description": "Reduces the damage of non-boss enemies",
+              "max_level": 15,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_enemy.png",
+              "wiki_icon": "PowerlessEnemy.png"
+            },
+            {
+              "name": "Powerless boss",
+              "description": "Reduces the damage of boss enemies",
+              "max_level": 15,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_boss.png",
+              "wiki_icon": "PowerlessBoss.png"
+            }
+          ],
+          "unlock_requirement": null
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 30,
+              "effect_at_max": "20%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            }
+          ],
+          "unlock_requirement": "5 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Meteorite hunter",
+              "description": "Increases the chance to get 100% more meteorites from the miner",
+              "max_level": 30,
+              "effect_at_max": "0.5%",
+              "additive": true,
+              "image": "meteorite_hunter.png",
+              "wiki_icon": "MeteoriteHunter.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Attribute damage",
+              "description": "Increases the damage of all heroes and guardians",
+              "max_level": 50,
+              "effect_at_max": "40%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            },
+            {
+              "name": "Weak enemy",
+              "wiki_name": "Weaklings",
+              "description": "Reduces the health of all non-boss enemies",
+              "max_level": 15,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_enemy.png",
+              "wiki_icon": "EnemyHealthDecrease.png"
+            }
+          ],
+          "unlock_requirement": "4 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 50,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            },
+            {
+              "name": "Weak boss",
+              "wiki_name": "Expose Weakness",
+              "description": "Reduces the health of all boss enemies",
+              "max_level": 15,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_boss.png",
+              "wiki_icon": "BossHealthDecrease.png"
+            }
+          ],
+          "unlock_requirement": "5 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Attribute health",
+              "description": "Increases the health of all heroes",
+              "max_level": 50,
+              "effect_at_max": "40%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 50,
+              "effect_at_max": "40%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            }
+          ],
+          "unlock_requirement": null
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Rage heroes",
+              "description": "Increases all attributes of heroes using Rage",
+              "max_level": 30,
+              "effect_at_max": "33%",
+              "additive": false,
+              "image": "rage_heroes.png",
+              "wiki_icon": "RageHeroes.png"
+            },
+            {
+              "name": "Mana heroes",
+              "description": "Increases all attributes of heroes using Mana",
+              "max_level": 30,
+              "effect_at_max": "33%",
+              "additive": false,
+              "image": "mana_heroes.png",
+              "wiki_icon": "ManaHeroes.png"
+            },
+            {
+              "name": "Energy heroes",
+              "description": "Increases all attributes of heroes using Energy",
+              "max_level": 30,
+              "effect_at_max": "33%",
+              "additive": false,
+              "image": "energy_heroes.png",
+              "wiki_icon": "EnergyHeroes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 2 hours for level 1 and increases gradually over the next 10 levels up to 5 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "2h"
+          },
+          {
+            "level": "2",
+            "duration": "2h 20m"
+          },
+          {
+            "level": "3",
+            "duration": "2h 40m"
+          },
+          {
+            "level": "4",
+            "duration": "3h"
+          },
+          {
+            "level": "5",
+            "duration": "3h 20m"
+          },
+          {
+            "level": "6",
+            "duration": "3h 40m"
+          },
+          {
+            "level": "7",
+            "duration": "4h"
+          },
+          {
+            "level": "8",
+            "duration": "4h 20m"
+          },
+          {
+            "level": "9",
+            "duration": "4h 40m"
+          },
+          {
+            "level": "10+",
+            "duration": "5h"
+          }
+        ]
+      },
+      "total_time_2_slots": "49 days 4 hours"
+    },
+    {
+      "tree": "3",
+      "applies_to_trees": "3",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_3",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 60,
+              "effect_at_max": "68%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 25,
+              "effect_at_max": "2%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Rage heroes",
+              "description": "Increases all attributes of heroes using Rage",
+              "max_level": 35,
+              "effect_at_max": "40%",
+              "additive": false,
+              "image": "rage_heroes.png",
+              "wiki_icon": "RageHeroes.png"
+            },
+            {
+              "name": "Mana heroes",
+              "description": "Increases all attributes of heroes using Mana",
+              "max_level": 35,
+              "effect_at_max": "40%",
+              "additive": false,
+              "image": "mana_heroes.png",
+              "wiki_icon": "ManaHeroes.png"
+            },
+            {
+              "name": "Energy heroes",
+              "description": "Increases all attributes of heroes using Energy",
+              "max_level": 35,
+              "effect_at_max": "40%",
+              "additive": false,
+              "image": "energy_heroes.png",
+              "wiki_icon": "EnergyHeroes.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Fist fight",
+              "description": "Increases all attributes of melee heroes",
+              "max_level": 40,
+              "effect_at_max": "25%",
+              "additive": false,
+              "image": "fist_fight.png",
+              "wiki_icon": "MeleeHeroes.png"
+            },
+            {
+              "name": "Precision",
+              "description": "Increases all attributes of ranged heroes",
+              "max_level": 40,
+              "effect_at_max": "25%",
+              "additive": false,
+              "image": "precision.png",
+              "wiki_icon": "RangedHeroes.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Magic spells",
+              "description": "Increases all attributes of spellcaster heroes",
+              "max_level": 40,
+              "effect_at_max": "25%",
+              "additive": false,
+              "image": "magic_spells.png",
+              "wiki_icon": "SpellcasterHeroes.png"
+            }
+          ],
+          "unlock_requirement": "9 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Tank specialization",
+              "description": "Increases all attributes of Tank heroes",
+              "max_level": 40,
+              "effect_at_max": "30%",
+              "additive": false,
+              "image": "tank_specialization.png",
+              "wiki_icon": "TankSpec.png"
+            },
+            {
+              "name": "Healer specialization",
+              "description": "Increases all attributes of Healer heroes",
+              "max_level": 40,
+              "effect_at_max": "30%",
+              "additive": false,
+              "image": "healer_specialization.png",
+              "wiki_icon": "HealerSpec.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Damage specialization",
+              "description": "Increases all attributes of Damage heroes",
+              "max_level": 40,
+              "effect_at_max": "30%",
+              "additive": false,
+              "image": "damage_specialization.png",
+              "wiki_icon": "DamageSpec.png"
+            }
+          ],
+          "unlock_requirement": "9 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "33%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            },
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "33%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "33%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases gold earnings",
+              "max_level": 50,
+              "effect_at_max": "25%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 50,
+              "effect_at_max": "25%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 4 hours for level 1 and increases gradually over the next 10 levels up to 7 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "4h"
+          },
+          {
+            "level": "2",
+            "duration": "4h 20m"
+          },
+          {
+            "level": "3",
+            "duration": "4h 40m"
+          },
+          {
+            "level": "4",
+            "duration": "5h"
+          },
+          {
+            "level": "5",
+            "duration": "5h 20m"
+          },
+          {
+            "level": "6",
+            "duration": "5h 40m"
+          },
+          {
+            "level": "7",
+            "duration": "6h"
+          },
+          {
+            "level": "8",
+            "duration": "6h 20m"
+          },
+          {
+            "level": "9",
+            "duration": "6h 40m"
+          },
+          {
+            "level": "10+",
+            "duration": "7h"
+          }
+        ]
+      },
+      "total_time_2_slots": "98 days 13 hours"
+    },
+    {
+      "tree": "4",
+      "applies_to_trees": "4",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_4",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "33%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Powerless enemy",
+              "description": "Reduces damage of non-boss enemies",
+              "max_level": 20,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_enemy.png",
+              "wiki_icon": "PowerlessEnemy.png"
+            },
+            {
+              "name": "Powerless boss",
+              "description": "Reduces damage of boss enemies",
+              "max_level": 20,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_boss.png",
+              "wiki_icon": "PowerlessBoss.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Tank specialization",
+              "description": "Increases all attributes of Tank heroes",
+              "max_level": 50,
+              "effect_at_max": "40%",
+              "additive": false,
+              "image": "tank_specialization.png",
+              "wiki_icon": "TankSpec.png"
+            },
+            {
+              "name": "Damage specialization",
+              "description": "Increases all attributes of Damage heroes",
+              "max_level": 50,
+              "effect_at_max": "40%",
+              "additive": false,
+              "image": "damage_specialization.png",
+              "wiki_icon": "DamageSpec.png"
+            },
+            {
+              "name": "Healer specialization",
+              "description": "Increases all attributes of Healer heroes",
+              "max_level": 50,
+              "effect_at_max": "40%",
+              "additive": false,
+              "image": "healer_specialization.png",
+              "wiki_icon": "HealerSpec.png"
+            }
+          ],
+          "unlock_requirement": "5 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 40,
+              "effect_at_max": "30%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            }
+          ],
+          "unlock_requirement": "4 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Weak enemy",
+              "description": "Reduces health of all non-boss enemies",
+              "max_level": 20,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_enemy.png",
+              "wiki_icon": "EnemyHealthDecrease.png"
+            },
+            {
+              "name": "Weak boss",
+              "description": "Reduces health of all boss enemies",
+              "max_level": 20,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_boss.png",
+              "wiki_icon": "BossHealthDecrease.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Leadership",
+              "description": "Increases all main attributes of the leader",
+              "max_level": 60,
+              "effect_at_max": "30%",
+              "additive": false,
+              "image": "leadership.png",
+              "wiki_icon": "Leadership.png"
+            },
+            {
+              "name": "Team bonus",
+              "description": "Increases all main attributes of the non-leader characters",
+              "max_level": 60,
+              "effect_at_max": "30%",
+              "additive": false,
+              "image": "team_bonus.png",
+              "wiki_icon": "TeamBonus.png"
+            }
+          ],
+          "unlock_requirement": "5 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "33%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "33%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 60,
+              "effect_at_max": "72%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            },
+            {
+              "name": "Raining gold",
+              "description": "Increases gold earnings",
+              "max_level": 50,
+              "effect_at_max": "30%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "33%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 4 hours 40 minutes for level 1 and increases gradually over the next 10 levels up to 10 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "4h 40m"
+          },
+          {
+            "level": "2",
+            "duration": "5h"
+          },
+          {
+            "level": "3",
+            "duration": "5h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "6h"
+          },
+          {
+            "level": "5",
+            "duration": "6h 40m"
+          },
+          {
+            "level": "6",
+            "duration": "7h 20m"
+          },
+          {
+            "level": "7",
+            "duration": "8h"
+          },
+          {
+            "level": "8",
+            "duration": "8h 40m"
+          },
+          {
+            "level": "9",
+            "duration": "9h 20m"
+          },
+          {
+            "level": "10+",
+            "duration": "10h"
+          }
+        ]
+      },
+      "total_time_2_slots": "144 days 12 hours"
+    },
+    {
+      "tree": "5",
+      "applies_to_trees": "5",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_5",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "42%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            },
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "42%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "42%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Precision",
+              "description": "Increases all attributes of ranged heroes",
+              "max_level": 55,
+              "effect_at_max": "40%",
+              "additive": false,
+              "image": "precision.png",
+              "wiki_icon": "RangedHeroes.png"
+            },
+            {
+              "name": "Magic spells",
+              "description": "Increases all attributes of spellcaster heroes",
+              "max_level": 55,
+              "effect_at_max": "40%",
+              "additive": false,
+              "image": "magic_spells.png",
+              "wiki_icon": "SpellcasterHeroes.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Fist fight",
+              "description": "Increases all attributes of melee heroes",
+              "max_level": 55,
+              "effect_at_max": "40%",
+              "additive": false,
+              "image": "fist_fight.png",
+              "wiki_icon": "MeleeHeroes.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Damage specialization",
+              "description": "Increases all attributes of Damage heroes",
+              "max_level": 55,
+              "effect_at_max": "42%",
+              "additive": false,
+              "image": "damage_specialization.png",
+              "wiki_icon": "DamageSpec.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Healer specialization",
+              "description": "Increases all attributes of Healer heroes",
+              "max_level": 55,
+              "effect_at_max": "42%",
+              "additive": false,
+              "image": "healer_specialization.png",
+              "wiki_icon": "HealerSpec.png"
+            },
+            {
+              "name": "Tank specialization",
+              "description": "Increases all attributes of Tank heroes",
+              "max_level": 55,
+              "effect_at_max": "42%",
+              "additive": false,
+              "image": "tank_specialization.png",
+              "wiki_icon": "TankSpec.png"
+            }
+          ],
+          "unlock_requirement": "5 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 60,
+              "effect_at_max": "155.6%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            },
+            {
+              "name": "Rage heroes",
+              "description": "Increases all attributes of heroes using Rage",
+              "max_level": 55,
+              "effect_at_max": "40%",
+              "additive": false,
+              "image": "rage_heroes.png",
+              "wiki_icon": "RageHeroes.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Mana heroes",
+              "description": "Increases all attributes of heroes using Mana",
+              "max_level": 55,
+              "effect_at_max": "40%",
+              "additive": false,
+              "image": "mana_heroes.png",
+              "wiki_icon": "ManaHeroes.png"
+            },
+            {
+              "name": "Energy heroes",
+              "description": "Increases all attributes of heroes using Energy",
+              "max_level": 55,
+              "effect_at_max": "40%",
+              "additive": false,
+              "image": "energy_heroes.png",
+              "wiki_icon": "EnergyHeroes.png"
+            }
+          ],
+          "unlock_requirement": null
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 50,
+              "effect_at_max": "32%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 25,
+              "effect_at_max": "35%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            },
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 55,
+              "effect_at_max": "35%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 5 hours for level 1 and increases gradually over the next 10 levels up to 11 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "5h"
+          },
+          {
+            "level": "2",
+            "duration": "5h 40m"
+          },
+          {
+            "level": "3",
+            "duration": "6h"
+          },
+          {
+            "level": "4",
+            "duration": "6h 40m"
+          },
+          {
+            "level": "5",
+            "duration": "7h 20m"
+          },
+          {
+            "level": "6",
+            "duration": "8h"
+          },
+          {
+            "level": "7",
+            "duration": "8h 40m"
+          },
+          {
+            "level": "8",
+            "duration": "9h 20m"
+          },
+          {
+            "level": "9",
+            "duration": "10h"
+          },
+          {
+            "level": "10+",
+            "duration": "11h"
+          }
+        ]
+      },
+      "total_time_2_slots": "187 days 11 hours"
+    },
+    {
+      "tree": "6",
+      "applies_to_trees": "6",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_6",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Leadership",
+              "description": "Increases all main attributes of the leader",
+              "max_level": 55,
+              "effect_at_max": "42%",
+              "additive": false,
+              "image": "leadership.png",
+              "wiki_icon": "Leadership.png"
+            },
+            {
+              "name": "Team bonus",
+              "description": "Increases all main attributes of the non-leader characters",
+              "max_level": 55,
+              "effect_at_max": "42%",
+              "additive": false,
+              "image": "team_bonus.png",
+              "wiki_icon": "TeamBonus.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "44%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "44%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "44%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Weak boss",
+              "description": "Reduces health of all boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_boss.png",
+              "wiki_icon": "BossHealthDecrease.png"
+            },
+            {
+              "name": "Weak enemy",
+              "description": "Reduces health of all non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_enemy.png",
+              "wiki_icon": "EnemyHealthDecrease.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 60,
+              "effect_at_max": "94%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "9 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Powerless boss",
+              "description": "Reduces damage of boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_boss.png",
+              "wiki_icon": "PowerlessBoss.png"
+            },
+            {
+              "name": "Powerless enemy",
+              "description": "Reduces damage of non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_enemy.png",
+              "wiki_icon": "PowerlessEnemy.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 25,
+              "effect_at_max": "50%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Rage heroes",
+              "description": "Increases all attributes of heroes using Rage",
+              "max_level": 55,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "rage_heroes.png",
+              "wiki_icon": "RageHeroes.png"
+            },
+            {
+              "name": "Energy heroes",
+              "description": "Increases all attributes of heroes using Energy",
+              "max_level": 55,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "energy_heroes.png",
+              "wiki_icon": "EnergyHeroes.png"
+            },
+            {
+              "name": "Mana heroes",
+              "description": "Increases all attributes of heroes using Mana",
+              "max_level": 55,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "mana_heroes.png",
+              "wiki_icon": "ManaHeroes.png"
+            }
+          ],
+          "unlock_requirement": "9 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 60,
+              "effect_at_max": "35%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 55,
+              "effect_at_max": "37%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 5 hours 20 minutes for level 1 and increases gradually over the next 10 levels up to 12 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "5h 20m"
+          },
+          {
+            "level": "2",
+            "duration": "6h"
+          },
+          {
+            "level": "3",
+            "duration": "6h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "6h 40m"
+          },
+          {
+            "level": "5",
+            "duration": "7h 20m"
+          },
+          {
+            "level": "6",
+            "duration": "8h 40m"
+          },
+          {
+            "level": "7",
+            "duration": "9h 40m"
+          },
+          {
+            "level": "8",
+            "duration": "10h 40m"
+          },
+          {
+            "level": "9",
+            "duration": "11h"
+          },
+          {
+            "level": "10+",
+            "duration": "12h"
+          }
+        ]
+      },
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "7",
+      "applies_to_trees": "7",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_7",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Tank specialization",
+              "description": "Increases all attributes of Tank heroes",
+              "max_level": 50,
+              "effect_at_max": "42%",
+              "additive": false,
+              "image": "tank_specialization.png",
+              "wiki_icon": "TankSpec.png"
+            },
+            {
+              "name": "Healer specialization",
+              "description": "Increases all attributes of Healer heroes",
+              "max_level": 50,
+              "effect_at_max": "42%",
+              "additive": false,
+              "image": "healer_specialization.png",
+              "wiki_icon": "HealerSpec.png"
+            },
+            {
+              "name": "Damage specialization",
+              "description": "Increases all attributes of Damage heroes",
+              "max_level": 50,
+              "effect_at_max": "42%",
+              "additive": false,
+              "image": "damage_specialization.png",
+              "wiki_icon": "DamageSpec.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 55,
+              "effect_at_max": "195%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Fist fight",
+              "description": "Increases all attributes of melee heroes",
+              "max_level": 55,
+              "effect_at_max": "43%",
+              "additive": false,
+              "image": "fist_fight.png",
+              "wiki_icon": "MeleeHeroes.png"
+            },
+            {
+              "name": "Rage heroes",
+              "description": "Increases all attributes of heroes using Rage",
+              "max_level": 60,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "rage_heroes.png",
+              "wiki_icon": "RageHeroes.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Precision",
+              "description": "Increases all attributes of ranged heroes",
+              "max_level": 55,
+              "effect_at_max": "43%",
+              "additive": false,
+              "image": "precision.png",
+              "wiki_icon": "RangedHeroes.png"
+            },
+            {
+              "name": "Energy heroes",
+              "description": "Increases all attributes of heroes using Energy",
+              "max_level": 60,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "energy_heroes.png",
+              "wiki_icon": "EnergyHeroes.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Magic spells",
+              "description": "Increases all attributes of spellcaster heroes",
+              "max_level": 55,
+              "effect_at_max": "43%",
+              "additive": false,
+              "image": "magic_spells.png",
+              "wiki_icon": "SpellcasterHeroes.png"
+            },
+            {
+              "name": "Mana heroes",
+              "description": "Increases all attributes of heroes using Mana",
+              "max_level": 60,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "mana_heroes.png",
+              "wiki_icon": "ManaHeroes.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 55,
+              "effect_at_max": "40%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 25,
+              "effect_at_max": "60%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            },
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "37%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 5 hours 40 minutes for level 1 and increases gradually over the next 10 levels up to 13 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "5h 40m"
+          },
+          {
+            "level": "2",
+            "duration": "6h 40m"
+          },
+          {
+            "level": "3",
+            "duration": "7h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "8h"
+          },
+          {
+            "level": "5",
+            "duration": "8h 40m"
+          },
+          {
+            "level": "6",
+            "duration": "9h 20m"
+          },
+          {
+            "level": "7",
+            "duration": "10h 20m"
+          },
+          {
+            "level": "8",
+            "duration": "11h"
+          },
+          {
+            "level": "9",
+            "duration": "12h"
+          },
+          {
+            "level": "10+",
+            "duration": "13h"
+          }
+        ]
+      },
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "8",
+      "applies_to_trees": "8",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_8",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "46%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            },
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "46%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "46%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Healer specialization",
+              "description": "Increases all attributes of Healer heroes",
+              "max_level": 50,
+              "effect_at_max": "44%",
+              "additive": false,
+              "image": "healer_specialization.png",
+              "wiki_icon": "HealerSpec.png"
+            },
+            {
+              "name": "Tank specialization",
+              "description": "Increases all attributes of Tank heroes",
+              "max_level": 50,
+              "effect_at_max": "44%",
+              "additive": false,
+              "image": "tank_specialization.png",
+              "wiki_icon": "TankSpec.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Damage specialization",
+              "description": "Increases all attributes of Damage heroes",
+              "max_level": 50,
+              "effect_at_max": "44%",
+              "additive": false,
+              "image": "damage_specialization.png",
+              "wiki_icon": "DamageSpec.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 55,
+              "effect_at_max": "104%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Weak boss",
+              "description": "Reduces health of all boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_boss.png",
+              "wiki_icon": "BossHealthDecrease.png"
+            },
+            {
+              "name": "Weak enemy",
+              "description": "Reduces health of all non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_enemy.png",
+              "wiki_icon": "EnemyHealthDecrease.png"
+            }
+          ],
+          "unlock_requirement": "5 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Team bonus",
+              "description": "Increases all main attributes of the non-leader characters",
+              "max_level": 60,
+              "effect_at_max": "44%",
+              "additive": false,
+              "image": "team_bonus.png",
+              "wiki_icon": "TeamBonus.png"
+            },
+            {
+              "name": "Leadership",
+              "description": "Increases all main attributes of the leader",
+              "max_level": 60,
+              "effect_at_max": "44%",
+              "additive": false,
+              "image": "leadership.png",
+              "wiki_icon": "Leadership.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Powerless boss",
+              "description": "Reduces damage of boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_boss.png",
+              "wiki_icon": "PowerlessBoss.png"
+            },
+            {
+              "name": "Powerless enemy",
+              "description": "Reduces damage of non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_enemy.png",
+              "wiki_icon": "PowerlessEnemy.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "39%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 30,
+              "effect_at_max": "65%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            },
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 55,
+              "effect_at_max": "42%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 6 hours for level 1 and increases gradually over the next 10 levels up to 14 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "6h"
+          },
+          {
+            "level": "2",
+            "duration": "7h 20m"
+          },
+          {
+            "level": "3",
+            "duration": "8h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "9h 20m"
+          },
+          {
+            "level": "5",
+            "duration": "10h"
+          },
+          {
+            "level": "6",
+            "duration": "10h 20m"
+          },
+          {
+            "level": "7",
+            "duration": "11h"
+          },
+          {
+            "level": "8",
+            "duration": "11h 20m"
+          },
+          {
+            "level": "9",
+            "duration": "13h"
+          },
+          {
+            "level": "10+",
+            "duration": "14h"
+          }
+        ]
+      },
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "9",
+      "applies_to_trees": "9",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_9",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "41%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 30,
+              "effect_at_max": "70%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "50%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "50%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "50%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Fist fight",
+              "description": "Increases all attributes of melee heroes",
+              "max_level": 55,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "fist_fight.png",
+              "wiki_icon": "MeleeHeroes.png"
+            },
+            {
+              "name": "Precision",
+              "description": "Increases all attributes of ranged heroes",
+              "max_level": 55,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "precision.png",
+              "wiki_icon": "RangedHeroes.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Magic spells",
+              "description": "Increases all attributes of spellcaster heroes",
+              "max_level": 55,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "magic_spells.png",
+              "wiki_icon": "SpellcasterHeroes.png"
+            }
+          ],
+          "unlock_requirement": "9 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Rage heroes",
+              "description": "Increases all attributes of heroes using Rage",
+              "max_level": 60,
+              "effect_at_max": "47%",
+              "additive": false,
+              "image": "rage_heroes.png",
+              "wiki_icon": "RageHeroes.png"
+            },
+            {
+              "name": "Energy heroes",
+              "description": "Increases all attributes of heroes using Energy",
+              "max_level": 60,
+              "effect_at_max": "47%",
+              "additive": false,
+              "image": "energy_heroes.png",
+              "wiki_icon": "EnergyHeroes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Mana heroes",
+              "description": "Increases all attributes of heroes using Mana",
+              "max_level": 60,
+              "effect_at_max": "47%",
+              "additive": false,
+              "image": "mana_heroes.png",
+              "wiki_icon": "ManaHeroes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Damage specialization",
+              "description": "Increases all attributes of Damage heroes",
+              "max_level": 50,
+              "effect_at_max": "43%",
+              "additive": false,
+              "image": "damage_specialization.png",
+              "wiki_icon": "DamageSpec.png"
+            },
+            {
+              "name": "Healer specialization",
+              "description": "Increases all attributes of Healer heroes",
+              "max_level": 50,
+              "effect_at_max": "43%",
+              "additive": false,
+              "image": "healer_specialization.png",
+              "wiki_icon": "HealerSpec.png"
+            },
+            {
+              "name": "Tank specialization",
+              "description": "Increases all attributes of Tank heroes",
+              "max_level": 50,
+              "effect_at_max": "43%",
+              "additive": false,
+              "image": "tank_specialization.png",
+              "wiki_icon": "TankSpec.png"
+            }
+          ],
+          "unlock_requirement": "9 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 55,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            },
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 55,
+              "effect_at_max": "205%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 6 hours 20 minutes for level 1 and increases gradually over the next 10 levels up to 15 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "6h 20m"
+          },
+          {
+            "level": "2",
+            "duration": "8h"
+          },
+          {
+            "level": "3",
+            "duration": "9h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "10h 40m"
+          },
+          {
+            "level": "5",
+            "duration": "11h 20m"
+          },
+          {
+            "level": "6",
+            "duration": "11h 40m"
+          },
+          {
+            "level": "7",
+            "duration": "12h"
+          },
+          {
+            "level": "8",
+            "duration": "13h"
+          },
+          {
+            "level": "9",
+            "duration": "14h"
+          },
+          {
+            "level": "10+",
+            "duration": "15h"
+          }
+        ]
+      },
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "10",
+      "applies_to_trees": "10",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_10",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Rage heroes",
+              "description": "Increases all attributes of heroes using Rage",
+              "max_level": 60,
+              "effect_at_max": "47%",
+              "additive": false,
+              "image": "rage_heroes.png",
+              "wiki_icon": "RageHeroes.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Energy heroes",
+              "description": "Increases all attributes of heroes using Energy",
+              "max_level": 60,
+              "effect_at_max": "47%",
+              "additive": false,
+              "image": "energy_heroes.png",
+              "wiki_icon": "EnergyHeroes.png"
+            },
+            {
+              "name": "Mana heroes",
+              "description": "Increases all attributes of heroes using Mana",
+              "max_level": 60,
+              "effect_at_max": "47%",
+              "additive": false,
+              "image": "mana_heroes.png",
+              "wiki_icon": "ManaHeroes.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "52%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "52%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "52%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 60,
+              "effect_at_max": "101%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Weak boss",
+              "description": "Reduces health of all boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_boss.png",
+              "wiki_icon": "BossHealthDecrease.png"
+            },
+            {
+              "name": "Powerless boss",
+              "description": "Reduces damage of boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_boss.png",
+              "wiki_icon": "PowerlessBoss.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Weak enemy",
+              "description": "Reduces health of all non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_enemy.png",
+              "wiki_icon": "EnemyHealthDecrease.png"
+            },
+            {
+              "name": "Powerless enemy",
+              "description": "Reduces damage of non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_enemy.png",
+              "wiki_icon": "PowerlessEnemy.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Leadership",
+              "description": "Increases all main attributes of the leader",
+              "max_level": 55,
+              "effect_at_max": "44%",
+              "additive": false,
+              "image": "leadership.png",
+              "wiki_icon": "Leadership.png"
+            },
+            {
+              "name": "Team bonus",
+              "description": "Increases all main attributes of the non-leader characters",
+              "max_level": 55,
+              "effect_at_max": "44%",
+              "additive": false,
+              "image": "team_bonus.png",
+              "wiki_icon": "TeamBonus.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "44%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 55,
+              "effect_at_max": "90%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            },
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "47%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 6 hours 40 minutes for level 1 and increases gradually over the next 10 levels up to 16 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "6h 40m"
+          },
+          {
+            "level": "2",
+            "duration": "8h 40m"
+          },
+          {
+            "level": "3",
+            "duration": "10h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "12h"
+          },
+          {
+            "level": "5",
+            "duration": "12h 40m"
+          },
+          {
+            "level": "6",
+            "duration": "13h"
+          },
+          {
+            "level": "7",
+            "duration": "13h 40m"
+          },
+          {
+            "level": "8",
+            "duration": "14h 20m"
+          },
+          {
+            "level": "9",
+            "duration": "15h"
+          },
+          {
+            "level": "10+",
+            "duration": "16h"
+          }
+        ]
+      },
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "11",
+      "applies_to_trees": "11",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_11",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "54%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            },
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "54%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "54%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Healer specialization",
+              "description": "Increases all attributes of Healer heroes",
+              "max_level": 50,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "healer_specialization.png",
+              "wiki_icon": "HealerSpec.png"
+            },
+            {
+              "name": "Tank specialization",
+              "description": "Increases all attributes of Tank heroes",
+              "max_level": 50,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "tank_specialization.png",
+              "wiki_icon": "TankSpec.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Damage specialization",
+              "description": "Increases all attributes of Damage heroes",
+              "max_level": 50,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "damage_specialization.png",
+              "wiki_icon": "DamageSpec.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 55,
+              "effect_at_max": "131%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Weak boss",
+              "description": "Reduces health of all boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_boss.png",
+              "wiki_icon": "BossHealthDecrease.png"
+            },
+            {
+              "name": "Weak enemy",
+              "description": "Reduces health of all non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_enemy.png",
+              "wiki_icon": "EnemyHealthDecrease.png"
+            }
+          ],
+          "unlock_requirement": "5 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Team bonus",
+              "description": "Increases all main attributes of the non-leader characters",
+              "max_level": 60,
+              "effect_at_max": "46%",
+              "additive": false,
+              "image": "team_bonus.png",
+              "wiki_icon": "TeamBonus.png"
+            },
+            {
+              "name": "Leadership",
+              "description": "Increases all main attributes of the leader",
+              "max_level": 60,
+              "effect_at_max": "46%",
+              "additive": false,
+              "image": "leadership.png",
+              "wiki_icon": "Leadership.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Powerless boss",
+              "description": "Reduces damage of boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_boss.png",
+              "wiki_icon": "PowerlessBoss.png"
+            },
+            {
+              "name": "Powerless enemy",
+              "description": "Reduces damage of non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_enemy.png",
+              "wiki_icon": "PowerlessEnemy.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "45%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 30,
+              "effect_at_max": "95%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            },
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 55,
+              "effect_at_max": "48%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 7 hours 40 minutes for level 1 and increases gradually over the next 10 levels up to 17 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "7h 40m"
+          },
+          {
+            "level": "2",
+            "duration": "9h 40m"
+          },
+          {
+            "level": "3",
+            "duration": "11h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "13h"
+          },
+          {
+            "level": "5",
+            "duration": "13h 40m"
+          },
+          {
+            "level": "6",
+            "duration": "14h"
+          },
+          {
+            "level": "7",
+            "duration": "14h 40m"
+          },
+          {
+            "level": "8",
+            "duration": "15h 20m"
+          },
+          {
+            "level": "9",
+            "duration": "16h"
+          },
+          {
+            "level": "10+",
+            "duration": "17h"
+          }
+        ]
+      },
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "12",
+      "applies_to_trees": "12",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_12",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "46%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 30,
+              "effect_at_max": "96%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "55%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "55%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "55%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Fist fight",
+              "description": "Increases all attributes of melee heroes",
+              "max_level": 55,
+              "effect_at_max": "47%",
+              "additive": false,
+              "image": "fist_fight.png",
+              "wiki_icon": "MeleeHeroes.png"
+            },
+            {
+              "name": "Precision",
+              "description": "Increases all attributes of ranged heroes",
+              "max_level": 55,
+              "effect_at_max": "47%",
+              "additive": false,
+              "image": "precision.png",
+              "wiki_icon": "RangedHeroes.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Magic spells",
+              "description": "Increases all attributes of spellcaster heroes",
+              "max_level": 55,
+              "effect_at_max": "47%",
+              "additive": false,
+              "image": "magic_spells.png",
+              "wiki_icon": "SpellcasterHeroes.png"
+            }
+          ],
+          "unlock_requirement": "9 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Rage heroes",
+              "description": "Increases all attributes of heroes using Rage",
+              "max_level": 60,
+              "effect_at_max": "48%",
+              "additive": false,
+              "image": "rage_heroes.png",
+              "wiki_icon": "RageHeroes.png"
+            },
+            {
+              "name": "Energy heroes",
+              "description": "Increases all attributes of heroes using Energy",
+              "max_level": 60,
+              "effect_at_max": "48%",
+              "additive": false,
+              "image": "energy_heroes.png",
+              "wiki_icon": "EnergyHeroes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Mana heroes",
+              "description": "Increases all attributes of heroes using Mana",
+              "max_level": 60,
+              "effect_at_max": "48%",
+              "additive": false,
+              "image": "mana_heroes.png",
+              "wiki_icon": "ManaHeroes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Damage specialization",
+              "description": "Increases all attributes of Damage heroes",
+              "max_level": 50,
+              "effect_at_max": "46%",
+              "additive": false,
+              "image": "damage_specialization.png",
+              "wiki_icon": "DamageSpec.png"
+            },
+            {
+              "name": "Healer specialization",
+              "description": "Increases all attributes of Healer heroes",
+              "max_level": 50,
+              "effect_at_max": "46%",
+              "additive": false,
+              "image": "healer_specialization.png",
+              "wiki_icon": "HealerSpec.png"
+            },
+            {
+              "name": "Tank specialization",
+              "description": "Increases all attributes of Tank heroes",
+              "max_level": 50,
+              "effect_at_max": "46%",
+              "additive": false,
+              "image": "tank_specialization.png",
+              "wiki_icon": "TankSpec.png"
+            }
+          ],
+          "unlock_requirement": "9 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 55,
+              "effect_at_max": "49%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            },
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 55,
+              "effect_at_max": "216%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 8 hours 40 minutes for level 1 and increases gradually over the next 10 levels up to 18 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "8h 40m"
+          },
+          {
+            "level": "2",
+            "duration": "10h 40m"
+          },
+          {
+            "level": "3",
+            "duration": "12h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "14h"
+          },
+          {
+            "level": "5",
+            "duration": "14h 40m"
+          },
+          {
+            "level": "6",
+            "duration": "15h"
+          },
+          {
+            "level": "7",
+            "duration": "15h 40m"
+          },
+          {
+            "level": "8",
+            "duration": "16h 20m"
+          },
+          {
+            "level": "9",
+            "duration": "17h 20m"
+          },
+          {
+            "level": "10+",
+            "duration": "18h"
+          }
+        ]
+      },
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "13",
+      "applies_to_trees": "13",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_13",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Rage heroes",
+              "description": "Increases all attributes of heroes using Rage",
+              "max_level": 60,
+              "effect_at_max": "49%",
+              "additive": false,
+              "image": "rage_heroes.png",
+              "wiki_icon": "RageHeroes.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Energy heroes",
+              "description": "Increases all attributes of heroes using Energy",
+              "max_level": 60,
+              "effect_at_max": "49%",
+              "additive": false,
+              "image": "energy_heroes.png",
+              "wiki_icon": "EnergyHeroes.png"
+            },
+            {
+              "name": "Mana heroes",
+              "description": "Increases all attributes of heroes using Mana",
+              "max_level": 60,
+              "effect_at_max": "49%",
+              "additive": false,
+              "image": "mana_heroes.png",
+              "wiki_icon": "ManaHeroes.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "56%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "56%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "56%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 60,
+              "effect_at_max": "212%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Weak boss",
+              "description": "Reduces health of all boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_boss.png",
+              "wiki_icon": "BossHealthDecrease.png"
+            },
+            {
+              "name": "Powerless boss",
+              "description": "Reduces damage of boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_boss.png",
+              "wiki_icon": "PowerlessBoss.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Weak enemy",
+              "description": "Reduces health of all non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_enemy.png",
+              "wiki_icon": "EnemyHealthDecrease.png"
+            },
+            {
+              "name": "Powerless enemy",
+              "description": "Reduces damage of non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_enemy.png",
+              "wiki_icon": "PowerlessEnemy.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Leadership",
+              "description": "Increases all main attributes of the leader",
+              "max_level": 55,
+              "effect_at_max": "47%",
+              "additive": false,
+              "image": "leadership.png",
+              "wiki_icon": "Leadership.png"
+            },
+            {
+              "name": "Team bonus",
+              "description": "Increases all main attributes of the non-leader characters",
+              "max_level": 55,
+              "effect_at_max": "47%",
+              "additive": false,
+              "image": "team_bonus.png",
+              "wiki_icon": "TeamBonus.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "55%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 55,
+              "effect_at_max": "98%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            },
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "50%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 9 hours 40 minutes for level 1 and increases gradually over the next 10 levels up to 19 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "9h 40m"
+          },
+          {
+            "level": "2",
+            "duration": "11h 40m"
+          },
+          {
+            "level": "3",
+            "duration": "13h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "15h"
+          },
+          {
+            "level": "5",
+            "duration": "15h 40m"
+          },
+          {
+            "level": "6",
+            "duration": "16h"
+          },
+          {
+            "level": "7",
+            "duration": "16h 40m"
+          },
+          {
+            "level": "8",
+            "duration": "17h 20m"
+          },
+          {
+            "level": "9",
+            "duration": "18h 20m"
+          },
+          {
+            "level": "10+",
+            "duration": "19h"
+          }
+        ]
+      },
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "14",
+      "applies_to_trees": "14",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_14",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "58%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            },
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "58%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "58%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Healer specialization",
+              "description": "Increases all attributes of Healer heroes",
+              "max_level": 50,
+              "effect_at_max": "47%",
+              "additive": false,
+              "image": "healer_specialization.png",
+              "wiki_icon": "HealerSpec.png"
+            },
+            {
+              "name": "Tank specialization",
+              "description": "Increases all attributes of Tank heroes",
+              "max_level": 50,
+              "effect_at_max": "47%",
+              "additive": false,
+              "image": "tank_specialization.png",
+              "wiki_icon": "TankSpec.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Damage specialization",
+              "description": "Increases all attributes of Damage heroes",
+              "max_level": 50,
+              "effect_at_max": "47%",
+              "additive": false,
+              "image": "damage_specialization.png",
+              "wiki_icon": "DamageSpec.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 55,
+              "effect_at_max": "118%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Weak boss",
+              "description": "Reduces health of all boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_boss.png",
+              "wiki_icon": "BossHealthDecrease.png"
+            },
+            {
+              "name": "Weak enemy",
+              "description": "Reduces health of all non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_enemy.png",
+              "wiki_icon": "EnemyHealthDecrease.png"
+            }
+          ],
+          "unlock_requirement": "5 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Team bonus",
+              "description": "Increases all main attributes of the non-leader characters",
+              "max_level": 60,
+              "effect_at_max": "48%",
+              "additive": false,
+              "image": "team_bonus.png",
+              "wiki_icon": "TeamBonus.png"
+            },
+            {
+              "name": "Leadership",
+              "description": "Increases all main attributes of the leader",
+              "max_level": 60,
+              "effect_at_max": "48%",
+              "additive": false,
+              "image": "leadership.png",
+              "wiki_icon": "Leadership.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Powerless boss",
+              "description": "Reduces damage of boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_boss.png",
+              "wiki_icon": "PowerlessBoss.png"
+            },
+            {
+              "name": "Powerless enemy",
+              "description": "Reduces damage of non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_enemy.png",
+              "wiki_icon": "PowerlessEnemy.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "50%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 30,
+              "effect_at_max": "100%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            },
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 55,
+              "effect_at_max": "52%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 10 hours 40 minutes for level 1 and increases gradually over the next 10 levels up to 20 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "10h 40m"
+          },
+          {
+            "level": "2",
+            "duration": "12h 40m"
+          },
+          {
+            "level": "3",
+            "duration": "14h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "16h"
+          },
+          {
+            "level": "5",
+            "duration": "16h 40m"
+          },
+          {
+            "level": "6",
+            "duration": "17h"
+          },
+          {
+            "level": "7",
+            "duration": "17h 40m"
+          },
+          {
+            "level": "8",
+            "duration": "18h 20m"
+          },
+          {
+            "level": "9",
+            "duration": "19h 20m"
+          },
+          {
+            "level": "10+",
+            "duration": "20h"
+          }
+        ]
+      },
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "15",
+      "applies_to_trees": "15",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_15",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "41%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 30,
+              "effect_at_max": "70%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "60%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "60%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "60%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Fist fight",
+              "description": "Increases all attributes of melee heroes",
+              "max_level": 55,
+              "effect_at_max": "49%",
+              "additive": false,
+              "image": "fist_fight.png",
+              "wiki_icon": "MeleeHeroes.png"
+            },
+            {
+              "name": "Precision",
+              "description": "Increases all attributes of ranged heroes",
+              "max_level": 55,
+              "effect_at_max": "49%",
+              "additive": false,
+              "image": "precision.png",
+              "wiki_icon": "RangedHeroes.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Magic spells",
+              "description": "Increases all attributes of spellcaster heroes",
+              "max_level": 55,
+              "effect_at_max": "49%",
+              "additive": false,
+              "image": "magic_spells.png",
+              "wiki_icon": "SpellcasterHeroes.png"
+            }
+          ],
+          "unlock_requirement": "9 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Rage heroes",
+              "description": "Increases all attributes of heroes using Rage",
+              "max_level": 60,
+              "effect_at_max": "50%",
+              "additive": false,
+              "image": "rage_heroes.png",
+              "wiki_icon": "RageHeroes.png"
+            },
+            {
+              "name": "Energy heroes",
+              "description": "Increases all attributes of heroes using Energy",
+              "max_level": 60,
+              "effect_at_max": "50%",
+              "additive": false,
+              "image": "energy_heroes.png",
+              "wiki_icon": "EnergyHeroes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Mana heroes",
+              "description": "Increases all attributes of heroes using Mana",
+              "max_level": 60,
+              "effect_at_max": "50%",
+              "additive": false,
+              "image": "mana_heroes.png",
+              "wiki_icon": "ManaHeroes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Damage specialization",
+              "description": "Increases all attributes of Damage heroes",
+              "max_level": 50,
+              "effect_at_max": "48%",
+              "additive": false,
+              "image": "damage_specialization.png",
+              "wiki_icon": "DamageSpec.png"
+            },
+            {
+              "name": "Healer specialization",
+              "description": "Increases all attributes of Healer heroes",
+              "max_level": 50,
+              "effect_at_max": "48%",
+              "additive": false,
+              "image": "healer_specialization.png",
+              "wiki_icon": "HealerSpec.png"
+            },
+            {
+              "name": "Tank specialization",
+              "description": "Increases all attributes of Tank heroes",
+              "max_level": 50,
+              "effect_at_max": "48%",
+              "additive": false,
+              "image": "tank_specialization.png",
+              "wiki_icon": "TankSpec.png"
+            }
+          ],
+          "unlock_requirement": "9 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 55,
+              "effect_at_max": "54%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            },
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 55,
+              "effect_at_max": "232%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 11 hours 40 minutes for level 1 and increases gradually over the next 10 levels up to 22 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "11h 40m"
+          },
+          {
+            "level": "2",
+            "duration": "13h 40m"
+          },
+          {
+            "level": "3",
+            "duration": "15h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "17h"
+          },
+          {
+            "level": "5",
+            "duration": "17h 40m"
+          },
+          {
+            "level": "6",
+            "duration": "18h"
+          },
+          {
+            "level": "7",
+            "duration": "18h 40m"
+          },
+          {
+            "level": "8",
+            "duration": "19h 20m"
+          },
+          {
+            "level": "9",
+            "duration": "20h 20m"
+          },
+          {
+            "level": "10+",
+            "duration": "22h"
+          }
+        ]
+      },
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "16",
+      "applies_to_trees": "16",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_16",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Rage heroes",
+              "description": "Increases all attributes of heroes using Rage",
+              "max_level": 60,
+              "effect_at_max": "51%",
+              "additive": false,
+              "image": "rage_heroes.png",
+              "wiki_icon": "RageHeroes.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Energy heroes",
+              "description": "Increases all attributes of heroes using Energy",
+              "max_level": 60,
+              "effect_at_max": "51%",
+              "additive": false,
+              "image": "energy_heroes.png",
+              "wiki_icon": "EnergyHeroes.png"
+            },
+            {
+              "name": "Mana heroes",
+              "description": "Increases all attributes of heroes using Mana",
+              "max_level": 60,
+              "effect_at_max": "51%",
+              "additive": false,
+              "image": "mana_heroes.png",
+              "wiki_icon": "ManaHeroes.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "61%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "61%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "61%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 60,
+              "effect_at_max": "136%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Weak boss",
+              "description": "Reduces health of all boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_boss.png",
+              "wiki_icon": "BossHealthDecrease.png"
+            },
+            {
+              "name": "Powerless boss",
+              "description": "Reduces damage of boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_boss.png",
+              "wiki_icon": "PowerlessBoss.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Weak enemy",
+              "description": "Reduces health of all non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_enemy.png",
+              "wiki_icon": "EnemyHealthDecrease.png"
+            },
+            {
+              "name": "Powerless enemy",
+              "description": "Reduces damage of non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_enemy.png",
+              "wiki_icon": "PowerlessEnemy.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Leadership",
+              "description": "Increases all main attributes of the leader",
+              "max_level": 55,
+              "effect_at_max": "50%",
+              "additive": false,
+              "image": "leadership.png",
+              "wiki_icon": "Leadership.png"
+            },
+            {
+              "name": "Team bonus",
+              "description": "Increases all main attributes of the non-leader characters",
+              "max_level": 55,
+              "effect_at_max": "50%",
+              "additive": false,
+              "image": "team_bonus.png",
+              "wiki_icon": "TeamBonus.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "51%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 55,
+              "effect_at_max": "103%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            },
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "55%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 12 hours 40 minutes for level 1 and increases gradually over the next 10 levels up to 22 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "12h 40m"
+          },
+          {
+            "level": "2",
+            "duration": "14h 40m"
+          },
+          {
+            "level": "3",
+            "duration": "16h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "18h"
+          },
+          {
+            "level": "5",
+            "duration": "18h 40m"
+          },
+          {
+            "level": "6",
+            "duration": "19h"
+          },
+          {
+            "level": "7",
+            "duration": "19h 40m"
+          },
+          {
+            "level": "8",
+            "duration": "20h 20m"
+          },
+          {
+            "level": "9",
+            "duration": "21h"
+          },
+          {
+            "level": "10+",
+            "duration": "22h"
+          }
+        ]
+      },
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "17",
+      "applies_to_trees": "17",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_17",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "63%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            },
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "63%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "63%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Healer specialization",
+              "description": "Increases all attributes of Healer heroes",
+              "max_level": 50,
+              "effect_at_max": "53%",
+              "additive": false,
+              "image": "healer_specialization.png",
+              "wiki_icon": "HealerSpec.png"
+            },
+            {
+              "name": "Tank specialization",
+              "description": "Increases all attributes of Tank heroes",
+              "max_level": 50,
+              "effect_at_max": "53%",
+              "additive": false,
+              "image": "tank_specialization.png",
+              "wiki_icon": "TankSpec.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Damage specialization",
+              "description": "Increases all attributes of Damage heroes",
+              "max_level": 50,
+              "effect_at_max": "53%",
+              "additive": false,
+              "image": "damage_specialization.png",
+              "wiki_icon": "DamageSpec.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 55,
+              "effect_at_max": "132%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Weak boss",
+              "description": "Reduces health of all boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_boss.png",
+              "wiki_icon": "BossHealthDecrease.png"
+            },
+            {
+              "name": "Weak enemy",
+              "description": "Reduces health of all non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_enemy.png",
+              "wiki_icon": "EnemyHealthDecrease.png"
+            }
+          ],
+          "unlock_requirement": "5 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Team bonus",
+              "description": "Increases all main attributes of the non-leader characters",
+              "max_level": 60,
+              "effect_at_max": "52%",
+              "additive": false,
+              "image": "team_bonus.png",
+              "wiki_icon": "TeamBonus.png"
+            },
+            {
+              "name": "Leadership",
+              "description": "Increases all main attributes of the leader",
+              "max_level": 60,
+              "effect_at_max": "52%",
+              "additive": false,
+              "image": "leadership.png",
+              "wiki_icon": "Leadership.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Powerless boss",
+              "description": "Reduces damage of boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_boss.png",
+              "wiki_icon": "PowerlessBoss.png"
+            },
+            {
+              "name": "Powerless enemy",
+              "description": "Reduces damage of non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_enemy.png",
+              "wiki_icon": "PowerlessEnemy.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "52%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 30,
+              "effect_at_max": "105%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            },
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 55,
+              "effect_at_max": "56%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 13 hours 40 minutes for level 1 and increases gradually over the next 10 levels up to 23 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "13h 40m"
+          },
+          {
+            "level": "2",
+            "duration": "15h 40m"
+          },
+          {
+            "level": "3",
+            "duration": "17h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "19h"
+          },
+          {
+            "level": "5",
+            "duration": "19h 40m"
+          },
+          {
+            "level": "6",
+            "duration": "20h"
+          },
+          {
+            "level": "7",
+            "duration": "20h 40m"
+          },
+          {
+            "level": "8",
+            "duration": "21h 20m"
+          },
+          {
+            "level": "9",
+            "duration": "22h"
+          },
+          {
+            "level": "10+",
+            "duration": "23h"
+          }
+        ]
+      },
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "18",
+      "applies_to_trees": "18",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_18",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "53%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 30,
+              "effect_at_max": "106%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "64%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "64%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "64%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Fist fight",
+              "description": "Increases all attributes of melee heroes",
+              "max_level": 55,
+              "effect_at_max": "56%",
+              "additive": false,
+              "image": "fist_fight.png",
+              "wiki_icon": "MeleeHeroes.png"
+            },
+            {
+              "name": "Precision",
+              "description": "Increases all attributes of ranged heroes",
+              "max_level": 55,
+              "effect_at_max": "56%",
+              "additive": false,
+              "image": "precision.png",
+              "wiki_icon": "RangedHeroes.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Magic spells",
+              "description": "Increases all attributes of spellcaster heroes",
+              "max_level": 55,
+              "effect_at_max": "56%",
+              "additive": false,
+              "image": "magic_spells.png",
+              "wiki_icon": "SpellcasterHeroes.png"
+            }
+          ],
+          "unlock_requirement": "9 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Rage heroes",
+              "description": "Increases all attributes of heroes using Rage",
+              "max_level": 60,
+              "effect_at_max": "54%",
+              "additive": false,
+              "image": "rage_heroes.png",
+              "wiki_icon": "RageHeroes.png"
+            },
+            {
+              "name": "Energy heroes",
+              "description": "Increases all attributes of heroes using Energy",
+              "max_level": 60,
+              "effect_at_max": "54%",
+              "additive": false,
+              "image": "energy_heroes.png",
+              "wiki_icon": "EnergyHeroes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Mana heroes",
+              "description": "Increases all attributes of heroes using Mana",
+              "max_level": 60,
+              "effect_at_max": "54%",
+              "additive": false,
+              "image": "mana_heroes.png",
+              "wiki_icon": "ManaHeroes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Damage specialization",
+              "description": "Increases all attributes of Damage heroes",
+              "max_level": 50,
+              "effect_at_max": "55%",
+              "additive": false,
+              "image": "damage_specialization.png",
+              "wiki_icon": "DamageSpec.png"
+            },
+            {
+              "name": "Healer specialization",
+              "description": "Increases all attributes of Healer heroes",
+              "max_level": 50,
+              "effect_at_max": "55%",
+              "additive": false,
+              "image": "healer_specialization.png",
+              "wiki_icon": "HealerSpec.png"
+            },
+            {
+              "name": "Tank specialization",
+              "description": "Increases all attributes of Tank heroes",
+              "max_level": 50,
+              "effect_at_max": "55%",
+              "additive": false,
+              "image": "tank_specialization.png",
+              "wiki_icon": "TankSpec.png"
+            }
+          ],
+          "unlock_requirement": "9 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 55,
+              "effect_at_max": "58%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            },
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 55,
+              "effect_at_max": "272%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 14 hours 40 minutes for level 1 and increases gradually over the next 10 levels up to 24 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "14h 40m"
+          },
+          {
+            "level": "2",
+            "duration": "16h 40m"
+          },
+          {
+            "level": "3",
+            "duration": "18h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "20h"
+          },
+          {
+            "level": "5",
+            "duration": "20h 40m"
+          },
+          {
+            "level": "6",
+            "duration": "21h"
+          },
+          {
+            "level": "7",
+            "duration": "21h 40m"
+          },
+          {
+            "level": "8",
+            "duration": "22h 20m"
+          },
+          {
+            "level": "9",
+            "duration": "23h"
+          },
+          {
+            "level": "10+",
+            "duration": "24h"
+          }
+        ]
+      },
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "19",
+      "applies_to_trees": "19",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_19",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Rage heroes",
+              "description": "Increases all attributes of heroes using Rage",
+              "max_level": 60,
+              "effect_at_max": "53%",
+              "additive": false,
+              "image": "rage_heroes.png",
+              "wiki_icon": "RageHeroes.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Energy heroes",
+              "description": "Increases all attributes of heroes using Energy",
+              "max_level": 60,
+              "effect_at_max": "53%",
+              "additive": false,
+              "image": "energy_heroes.png",
+              "wiki_icon": "EnergyHeroes.png"
+            },
+            {
+              "name": "Mana heroes",
+              "description": "Increases all attributes of heroes using Mana",
+              "max_level": 60,
+              "effect_at_max": "53%",
+              "additive": false,
+              "image": "mana_heroes.png",
+              "wiki_icon": "ManaHeroes.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "66%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "66%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "66%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 60,
+              "effect_at_max": "144%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Weak boss",
+              "description": "Reduces health of all boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_boss.png",
+              "wiki_icon": "BossHealthDecrease.png"
+            },
+            {
+              "name": "Powerless boss",
+              "description": "Reduces damage of boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_boss.png",
+              "wiki_icon": "PowerlessBoss.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Weak enemy",
+              "description": "Reduces health of all non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_enemy.png",
+              "wiki_icon": "EnemyHealthDecrease.png"
+            },
+            {
+              "name": "Powerless enemy",
+              "description": "Reduces damage of non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_enemy.png",
+              "wiki_icon": "PowerlessEnemy.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Leadership",
+              "description": "Increases all main attributes of the leader",
+              "max_level": 55,
+              "effect_at_max": "53%",
+              "additive": false,
+              "image": "leadership.png",
+              "wiki_icon": "Leadership.png"
+            },
+            {
+              "name": "Team bonus",
+              "description": "Increases all main attributes of the non-leader characters",
+              "max_level": 55,
+              "effect_at_max": "53%",
+              "additive": false,
+              "image": "team_bonus.png",
+              "wiki_icon": "TeamBonus.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "55%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 55,
+              "effect_at_max": "108%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            },
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "60%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 15 hours 40 minutes for level 1 and increases gradually over the next 10 levels up to 25 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "15h 40m"
+          },
+          {
+            "level": "2",
+            "duration": "17h 40m"
+          },
+          {
+            "level": "3",
+            "duration": "19h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "21h"
+          },
+          {
+            "level": "5",
+            "duration": "21h 40m"
+          },
+          {
+            "level": "6",
+            "duration": "22h"
+          },
+          {
+            "level": "7",
+            "duration": "22h 40m"
+          },
+          {
+            "level": "8",
+            "duration": "23h 20m"
+          },
+          {
+            "level": "9",
+            "duration": "24h"
+          },
+          {
+            "level": "10+",
+            "duration": "25h"
+          }
+        ]
+      },
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "20",
+      "applies_to_trees": "20",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_20",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "68%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            },
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "68%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "68%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Healer specialization",
+              "description": "Increases all attributes of Healer heroes",
+              "max_level": 50,
+              "effect_at_max": "59%",
+              "additive": false,
+              "image": "healer_specialization.png",
+              "wiki_icon": "HealerSpec.png"
+            },
+            {
+              "name": "Tank specialization",
+              "description": "Increases all attributes of Tank heroes",
+              "max_level": 50,
+              "effect_at_max": "59%",
+              "additive": false,
+              "image": "tank_specialization.png",
+              "wiki_icon": "TankSpec.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Damage specialization",
+              "description": "Increases all attributes of Damage heroes",
+              "max_level": 50,
+              "effect_at_max": "59%",
+              "additive": false,
+              "image": "damage_specialization.png",
+              "wiki_icon": "DamageSpec.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 55,
+              "effect_at_max": "147%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Weak boss",
+              "description": "Reduces health of all boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_boss.png",
+              "wiki_icon": "BossHealthDecrease.png"
+            },
+            {
+              "name": "Weak enemy",
+              "description": "Reduces health of all non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_enemy.png",
+              "wiki_icon": "EnemyHealthDecrease.png"
+            }
+          ],
+          "unlock_requirement": "5 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Team bonus",
+              "description": "Increases all main attributes of the non-leader characters",
+              "max_level": 60,
+              "effect_at_max": "56%",
+              "additive": false,
+              "image": "team_bonus.png",
+              "wiki_icon": "TeamBonus.png"
+            },
+            {
+              "name": "Leadership",
+              "description": "Increases all main attributes of the leader",
+              "max_level": 60,
+              "effect_at_max": "56%",
+              "additive": false,
+              "image": "leadership.png",
+              "wiki_icon": "Leadership.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Powerless boss",
+              "description": "Reduces damage of boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_boss.png",
+              "wiki_icon": "PowerlessBoss.png"
+            },
+            {
+              "name": "Powerless enemy",
+              "description": "Reduces damage of non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_enemy.png",
+              "wiki_icon": "PowerlessEnemy.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "54%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 30,
+              "effect_at_max": "110%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            },
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 55,
+              "effect_at_max": "60%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 16 hours 40 minutes for level 1 and increases gradually over the next 10 levels up to 26 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "16h 40m"
+          },
+          {
+            "level": "2",
+            "duration": "18h 40m"
+          },
+          {
+            "level": "3",
+            "duration": "20h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "22h"
+          },
+          {
+            "level": "5",
+            "duration": "22h 40m"
+          },
+          {
+            "level": "6",
+            "duration": "23h"
+          },
+          {
+            "level": "7",
+            "duration": "23h 40m"
+          },
+          {
+            "level": "8",
+            "duration": "24h 20m"
+          },
+          {
+            "level": "9",
+            "duration": "25h"
+          },
+          {
+            "level": "10+",
+            "duration": "26h"
+          }
+        ]
+      },
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "21",
+      "applies_to_trees": "21",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_21",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "56%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 30,
+              "effect_at_max": "110%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "68%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "68%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "68%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Fist fight",
+              "description": "Increases all attributes of melee heroes",
+              "max_level": 55,
+              "effect_at_max": "63%",
+              "additive": false,
+              "image": "fist_fight.png",
+              "wiki_icon": "MeleeHeroes.png"
+            },
+            {
+              "name": "Precision",
+              "description": "Increases all attributes of ranged heroes",
+              "max_level": 55,
+              "effect_at_max": "63%",
+              "additive": false,
+              "image": "precision.png",
+              "wiki_icon": "RangedHeroes.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Magic spells",
+              "description": "Increases all attributes of spellcaster heroes",
+              "max_level": 55,
+              "effect_at_max": "63%",
+              "additive": false,
+              "image": "magic_spells.png",
+              "wiki_icon": "SpellcasterHeroes.png"
+            }
+          ],
+          "unlock_requirement": "9 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Rage heroes",
+              "description": "Increases all attributes of heroes using Rage",
+              "max_level": 60,
+              "effect_at_max": "58%",
+              "additive": false,
+              "image": "rage_heroes.png",
+              "wiki_icon": "RageHeroes.png"
+            },
+            {
+              "name": "Energy heroes",
+              "description": "Increases all attributes of heroes using Energy",
+              "max_level": 60,
+              "effect_at_max": "58%",
+              "additive": false,
+              "image": "energy_heroes.png",
+              "wiki_icon": "EnergyHeroes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Mana heroes",
+              "description": "Increases all attributes of heroes using Mana",
+              "max_level": 60,
+              "effect_at_max": "58%",
+              "additive": false,
+              "image": "mana_heroes.png",
+              "wiki_icon": "ManaHeroes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Damage specialization",
+              "description": "Increases all attributes of Damage heroes",
+              "max_level": 50,
+              "effect_at_max": "62%",
+              "additive": false,
+              "image": "damage_specialization.png",
+              "wiki_icon": "DamageSpec.png"
+            },
+            {
+              "name": "Healer specialization",
+              "description": "Increases all attributes of Healer heroes",
+              "max_level": 50,
+              "effect_at_max": "62%",
+              "additive": false,
+              "image": "healer_specialization.png",
+              "wiki_icon": "HealerSpec.png"
+            },
+            {
+              "name": "Tank specialization",
+              "description": "Increases all attributes of Tank heroes",
+              "max_level": 50,
+              "effect_at_max": "62%",
+              "additive": false,
+              "image": "tank_specialization.png",
+              "wiki_icon": "TankSpec.png"
+            }
+          ],
+          "unlock_requirement": "9 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 55,
+              "effect_at_max": "62%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            },
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 55,
+              "effect_at_max": "316%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {
+        "summary": "The research duration starts at 17 hours 40 minutes for level 1 and increases gradually over the next 10 levels up to 27 hours.",
+        "per_level": [
+          {
+            "level": "1",
+            "duration": "17h 40m"
+          },
+          {
+            "level": "2",
+            "duration": "19h 40m"
+          },
+          {
+            "level": "3",
+            "duration": "21h 20m"
+          },
+          {
+            "level": "4",
+            "duration": "23h"
+          },
+          {
+            "level": "5",
+            "duration": "23h 40m"
+          },
+          {
+            "level": "6",
+            "duration": "24h"
+          },
+          {
+            "level": "7",
+            "duration": "24h 40m"
+          },
+          {
+            "level": "8",
+            "duration": "25h 20m"
+          },
+          {
+            "level": "9",
+            "duration": "26h"
+          },
+          {
+            "level": "10+",
+            "duration": "27h"
+          }
+        ]
+      },
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "A",
+      "applies_to_trees": "22, 25, 28, ...",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_A",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Rage heroes",
+              "description": "Increases all attributes of heroes using Rage",
+              "max_level": 60,
+              "effect_at_max": "53%",
+              "additive": false,
+              "image": "rage_heroes.png",
+              "wiki_icon": "RageHeroes.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Energy heroes",
+              "description": "Increases all attributes of heroes using Energy",
+              "max_level": 60,
+              "effect_at_max": "53%",
+              "additive": false,
+              "image": "energy_heroes.png",
+              "wiki_icon": "EnergyHeroes.png"
+            },
+            {
+              "name": "Mana heroes",
+              "description": "Increases all attributes of heroes using Mana",
+              "max_level": 60,
+              "effect_at_max": "53%",
+              "additive": false,
+              "image": "mana_heroes.png",
+              "wiki_icon": "ManaHeroes.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "68%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "68%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "68%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 60,
+              "effect_at_max": "126%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Weak boss",
+              "description": "Reduces health of all boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_boss.png",
+              "wiki_icon": "BossHealthDecrease.png"
+            },
+            {
+              "name": "Powerless boss",
+              "description": "Reduces damage of boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_boss.png",
+              "wiki_icon": "PowerlessBoss.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Weak enemy",
+              "description": "Reduces health of all non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_enemy.png",
+              "wiki_icon": "EnemyHealthDecrease.png"
+            },
+            {
+              "name": "Powerless enemy",
+              "description": "Reduces damage of non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_enemy.png",
+              "wiki_icon": "PowerlessEnemy.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Leadership",
+              "description": "Increases all main attributes of the leader",
+              "max_level": 55,
+              "effect_at_max": "53%",
+              "additive": false,
+              "image": "leadership.png",
+              "wiki_icon": "Leadership.png"
+            },
+            {
+              "name": "Team bonus",
+              "description": "Increases all main attributes of the non-leader characters",
+              "max_level": 55,
+              "effect_at_max": "53%",
+              "additive": false,
+              "image": "team_bonus.png",
+              "wiki_icon": "TeamBonus.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "56%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 55,
+              "effect_at_max": "110%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            },
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "62%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {},
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "B",
+      "applies_to_trees": "23, 26, 29, ...",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_B",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "68%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            },
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "68%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "68%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Healer specialization",
+              "description": "Increases all attributes of Healer heroes",
+              "max_level": 50,
+              "effect_at_max": "56%",
+              "additive": false,
+              "image": "healer_specialization.png",
+              "wiki_icon": "HealerSpec.png"
+            },
+            {
+              "name": "Tank specialization",
+              "description": "Increases all attributes of Tank heroes",
+              "max_level": 50,
+              "effect_at_max": "56%",
+              "additive": false,
+              "image": "tank_specialization.png",
+              "wiki_icon": "TankSpec.png"
+            }
+          ],
+          "unlock_requirement": "6 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Damage specialization",
+              "description": "Increases all attributes of Damage heroes",
+              "max_level": 50,
+              "effect_at_max": "56%",
+              "additive": false,
+              "image": "damage_specialization.png",
+              "wiki_icon": "DamageSpec.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 55,
+              "effect_at_max": "138%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Weak boss",
+              "description": "Reduces health of all boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_boss.png",
+              "wiki_icon": "BossHealthDecrease.png"
+            },
+            {
+              "name": "Weak enemy",
+              "description": "Reduces health of all non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "weak_enemy.png",
+              "wiki_icon": "EnemyHealthDecrease.png"
+            }
+          ],
+          "unlock_requirement": "5 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Team bonus",
+              "description": "Increases all main attributes of the non-leader characters",
+              "max_level": 60,
+              "effect_at_max": "53%",
+              "additive": false,
+              "image": "team_bonus.png",
+              "wiki_icon": "TeamBonus.png"
+            },
+            {
+              "name": "Leadership",
+              "description": "Increases all main attributes of the leader",
+              "max_level": 60,
+              "effect_at_max": "53%",
+              "additive": false,
+              "image": "leadership.png",
+              "wiki_icon": "Leadership.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Powerless boss",
+              "description": "Reduces damage of boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_boss.png",
+              "wiki_icon": "PowerlessBoss.png"
+            },
+            {
+              "name": "Powerless enemy",
+              "description": "Reduces damage of non-boss enemies",
+              "max_level": 30,
+              "effect_at_max": "1%",
+              "additive": true,
+              "image": "powerless_enemy.png",
+              "wiki_icon": "PowerlessEnemy.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "56%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 30,
+              "effect_at_max": "110%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            },
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 55,
+              "effect_at_max": "62%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {},
+      "total_time_2_slots": null
+    },
+    {
+      "tree": "C",
+      "applies_to_trees": "24, 27, 30, ...",
+      "source": "https://firestone-idle-rpg.fandom.com/wiki/Firestone_Research_Tree_C",
+      "columns": [
+        {
+          "column": 1,
+          "researches": [
+            {
+              "name": "Raining gold",
+              "description": "Increases all gold earnings",
+              "max_level": 55,
+              "effect_at_max": "56%",
+              "additive": false,
+              "image": "raining_gold.png",
+              "wiki_icon": "RainingGold.png"
+            },
+            {
+              "name": "Firestone effect",
+              "description": "Increases the firestone effect",
+              "max_level": 30,
+              "effect_at_max": "110%",
+              "additive": true,
+              "image": "firestone_effect.png",
+              "wiki_icon": "FirestoneEffect.png"
+            }
+          ],
+          "unlock_requirement": "unlocked"
+        },
+        {
+          "column": 2,
+          "researches": [
+            {
+              "name": "Attribute health",
+              "description": "Increases health of all heroes",
+              "max_level": 60,
+              "effect_at_max": "68%",
+              "additive": false,
+              "image": "attribute_health.png",
+              "wiki_icon": "AttributeHealth.png"
+            },
+            {
+              "name": "Attribute damage",
+              "description": "Increases damage of all heroes and guardians",
+              "max_level": 60,
+              "effect_at_max": "68%",
+              "additive": false,
+              "image": "attribute_damage.png",
+              "wiki_icon": "AttributeDamage.png"
+            },
+            {
+              "name": "Attribute armor",
+              "description": "Increases armor of all heroes",
+              "max_level": 60,
+              "effect_at_max": "68%",
+              "additive": false,
+              "image": "attribute_armor.png",
+              "wiki_icon": "AttributeArmor.png"
+            }
+          ],
+          "unlock_requirement": "7 levels in the previous research(es)"
+        },
+        {
+          "column": 3,
+          "researches": [
+            {
+              "name": "Fist fight",
+              "description": "Increases all attributes of melee heroes",
+              "max_level": 55,
+              "effect_at_max": "63%",
+              "additive": false,
+              "image": "fist_fight.png",
+              "wiki_icon": "MeleeHeroes.png"
+            },
+            {
+              "name": "Precision",
+              "description": "Increases all attributes of ranged heroes",
+              "max_level": 55,
+              "effect_at_max": "63%",
+              "additive": false,
+              "image": "precision.png",
+              "wiki_icon": "RangedHeroes.png"
+            }
+          ],
+          "unlock_requirement": "8 levels in the previous research(es)"
+        },
+        {
+          "column": 4,
+          "researches": [
+            {
+              "name": "Magic spells",
+              "description": "Increases all attributes of spellcaster heroes",
+              "max_level": 55,
+              "effect_at_max": "63%",
+              "additive": false,
+              "image": "magic_spells.png",
+              "wiki_icon": "SpellcasterHeroes.png"
+            }
+          ],
+          "unlock_requirement": "9 levels in the previous research(es)"
+        },
+        {
+          "column": 5,
+          "researches": [
+            {
+              "name": "Rage heroes",
+              "description": "Increases all attributes of heroes using Rage",
+              "max_level": 60,
+              "effect_at_max": "58%",
+              "additive": false,
+              "image": "rage_heroes.png",
+              "wiki_icon": "RageHeroes.png"
+            },
+            {
+              "name": "Energy heroes",
+              "description": "Increases all attributes of heroes using Energy",
+              "max_level": 60,
+              "effect_at_max": "58%",
+              "additive": false,
+              "image": "energy_heroes.png",
+              "wiki_icon": "EnergyHeroes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 6,
+          "researches": [
+            {
+              "name": "Mana heroes",
+              "description": "Increases all attributes of heroes using Mana",
+              "max_level": 60,
+              "effect_at_max": "58%",
+              "additive": false,
+              "image": "mana_heroes.png",
+              "wiki_icon": "ManaHeroes.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        },
+        {
+          "column": 7,
+          "researches": [
+            {
+              "name": "Damage specialization",
+              "description": "Increases all attributes of Damage heroes",
+              "max_level": 50,
+              "effect_at_max": "62%",
+              "additive": false,
+              "image": "damage_specialization.png",
+              "wiki_icon": "DamageSpec.png"
+            },
+            {
+              "name": "Healer specialization",
+              "description": "Increases all attributes of Healer heroes",
+              "max_level": 50,
+              "effect_at_max": "62%",
+              "additive": false,
+              "image": "healer_specialization.png",
+              "wiki_icon": "HealerSpec.png"
+            },
+            {
+              "name": "Tank specialization",
+              "description": "Increases all attributes of Tank heroes",
+              "max_level": 50,
+              "effect_at_max": "62%",
+              "additive": false,
+              "image": "tank_specialization.png",
+              "wiki_icon": "TankSpec.png"
+            }
+          ],
+          "unlock_requirement": "9 levels in the previous research(es)"
+        },
+        {
+          "column": 8,
+          "researches": [
+            {
+              "name": "All main attributes",
+              "description": "Increases all attributes of all heroes and guardians",
+              "max_level": 55,
+              "effect_at_max": "62%",
+              "additive": false,
+              "image": "all_main_attributes.png",
+              "wiki_icon": "AllAttributes.png"
+            },
+            {
+              "name": "Guardian power",
+              "description": "Increases the damage of all guardians",
+              "max_level": 55,
+              "effect_at_max": "316%",
+              "additive": false,
+              "image": "guardian_power.png",
+              "wiki_icon": "GuardianPower.png"
+            }
+          ],
+          "unlock_requirement": "10 levels in the previous research(es)"
+        }
+      ],
+      "research_duration": {},
+      "total_time_2_slots": null
+    }
+  ]
+}

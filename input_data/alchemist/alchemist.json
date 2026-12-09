@@ -1,0 +1,84 @@
+{
+  "title": "Alchemist",
+  "info": [
+    "The alchemist can conduct experiments using different materials (Dragon Blood, Strange Dust and Exotic Coins). Each experiment has a duration of 3 hours until it is complete. He can conduct up to 3 experiments at the same time.",
+    "The Alchemist is locked. Reach character level {0} to unlock him.",
+    "Reduces the duration of all experiments of the alchemist (Alchemy guild perk)"
+  ],
+  "items": [
+    {
+      "name": "Dragon blood",
+      "description": "Conduct experiments or transmute gear chests at the alchemist.",
+      "image": "dragon_blood.png",
+      "game_sprite": "dragonBlood128"
+    },
+    {
+      "name": "Strange dust",
+      "description": "Upgrade your guardians at the magic quarter.",
+      "image": "strange_dust.png",
+      "game_sprite": "strangeDustIcon128"
+    },
+    {
+      "name": "Exotic coin",
+      "description": "Buy the exotic upgrades of the exotic merchant.",
+      "image": "exotic_coin.png",
+      "game_sprite": "exoticCoin128"
+    },
+    {
+      "name": "Elixir of life",
+      "description": "Transmute jewel chests at the alchemist.",
+      "image": "elixir_of_life.png",
+      "game_sprite": "elixirOfLife128"
+    },
+    {
+      "name": "Star essence",
+      "description": "Transmute celestial chests at the alchemist.",
+      "image": "star_essence.png",
+      "game_sprite": "starEssence128"
+    }
+  ],
+  "ui_images": [
+    {
+      "name": "Alchemist avatar",
+      "description": null,
+      "image": "ui/alchemist_avatar.png",
+      "game_sprite": "avatarAlchemist164"
+    },
+    {
+      "name": "Alchemy experiments",
+      "description": null,
+      "image": "ui/alchemy_experiments.png",
+      "game_sprite": "alchemyExperiments"
+    },
+    {
+      "name": "Experiments",
+      "description": null,
+      "image": "ui/experiments.png",
+      "game_sprite": "experiments"
+    },
+    {
+      "name": "Experiments icon",
+      "description": null,
+      "image": "ui/experiments_icon.png",
+      "game_sprite": "experimentsIcon"
+    },
+    {
+      "name": "Experiment background",
+      "description": null,
+      "image": "ui/experiment_background.png",
+      "game_sprite": "experimentBG"
+    },
+    {
+      "name": "Amulet of alchemy",
+      "description": null,
+      "image": "ui/amulet_of_alchemy.png",
+      "game_sprite": "amuletOfAlchemy"
+    },
+    {
+      "name": "Alchemy guild perk",
+      "description": null,
+      "image": "ui/alchemy_guild_perk.png",
+      "game_sprite": "alchemyx128"
+    }
+  ]
+}

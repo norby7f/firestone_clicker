@@ -1,0 +1,417 @@
+{
+  "title": "World map missions",
+  "info": [
+    "This is the world map of Alandria. In this map you can do missions and receive honor and other rewards in return. The missions expire after 6 hours. Upon expiration new random missions are generated on the map.",
+    "Honor is the basic reward of the missions, you need that in order to increase your Rank.",
+    "Rank defines how many squads you can send simultaneously on missions. It also defines how many missions can appear on the map every time they refresh. Rank also increases your Honor Effect which in turn increases all the main attributes of your heroes.",
+    "Silver Missions require twice as many squads to complete, but in return grant you double rewards.",
+    "Ranks (low to high): Champion, Lieutenant, Centurion, Commander, General, Warlord, Hero, Vanquisher, Conqueror (higher ranks exist; names are server-driven)."
+  ],
+  "items": [
+    {
+      "name": "Scout mission",
+      "description": "Scout missions are the shortest in duration with an average time of 30 minutes. They reward you with 10 Strange Dust plus 1 honor.",
+      "image": "scout_mission.png",
+      "game_sprite": "missionScoutIcon",
+      "kind": "mission_type",
+      "image_completed": "scout_mission_completed.png"
+    },
+    {
+      "name": "Adventure mission",
+      "description": "Adventure missions duration is 1 hour on average. They reward you with 2 random Scrolls plus 2 honor.",
+      "image": "adventure_mission.png",
+      "game_sprite": "missionAdventureIcon",
+      "kind": "mission_type",
+      "image_completed": "adventure_mission_completed.png"
+    },
+    {
+      "name": "War mission",
+      "description": "War missions duration is 2 hours on average. They reward you with 1 random rarity Gear Chest plus 4 honor.",
+      "image": "war_mission.png",
+      "game_sprite": "missionWarIcon",
+      "kind": "mission_type",
+      "image_completed": "war_mission_completed.png"
+    },
+    {
+      "name": "Monster mission",
+      "description": "Monster missions have a 33.3% chance to appear every time new missions are generated. Their duration is 7 hours on average and they reward you with 1 Epic Gear Chest plus 28 honor.",
+      "image": "monster_mission.png",
+      "game_sprite": "missionMonsterIcon",
+      "kind": "mission_type",
+      "image_completed": "monster_mission_completed.png"
+    },
+    {
+      "name": "Dragon mission",
+      "description": "Dragon missions appear every time new missions are generated. Their duration is 4 hours on average and they reward you with 50 Dragon Blood plus 16 honor.",
+      "image": "dragon_mission.png",
+      "game_sprite": "missionDragonIcon",
+      "kind": "mission_type",
+      "image_completed": "dragon_mission_completed.png"
+    },
+    {
+      "name": "Naval mission",
+      "description": "Naval missions have a 25% chance to appear every time new missions are generated. Their duration is 7 hours on average and they reward you with 1 Legendary Gear Chest plus 28 honor.",
+      "image": "naval_mission.png",
+      "game_sprite": "missionNavalIcon",
+      "kind": "mission_type",
+      "image_completed": "naval_mission_completed.png"
+    },
+    {
+      "name": "Titan mission",
+      "description": "Titan missions have 25% chance to appear every time new missions are generated. Their duration is 7 hours on average and they reward you with 1 Mythic Gear Chest plus 28 honor.",
+      "image": "titan_mission.png",
+      "game_sprite": "titanMissionIcon",
+      "kind": "mission_type",
+      "image_completed": "titan_mission_completed.png"
+    },
+    {
+      "name": "Shadow mission",
+      "description": "Shadow missions have 25% chance to appear every time new missions are generated. Their duration is 7 hours on average and they reward you with 1 Titan Gear Chest plus 28 honor.",
+      "image": "shadow_mission.png",
+      "game_sprite": "missionShadowIcon",
+      "kind": "mission_type",
+      "image_completed": "shadow_mission_completed.png"
+    },
+    {
+      "name": "Sacred mission",
+      "description": "Sacred missions have 25% chance to appear every time new missions are generated. Their duration is 7 hours on average and they reward you with 1 Angel Gear Chest plus 28 honor.",
+      "image": "sacred_mission.png",
+      "game_sprite": "missionSacredIcon",
+      "kind": "mission_type",
+      "image_completed": "sacred_mission_completed.png"
+    },
+    {
+      "name": "Mystery mission",
+      "description": "During the event, every time the missions on the map refresh, there will be 1 mission rewarding you with {0} mystery boxes.",
+      "image": "mystery_mission.png",
+      "game_sprite": "missionMysteryBoxIcon",
+      "kind": "mission_type",
+      "image_completed": "mystery_mission_completed.png"
+    }
+  ],
+  "missions": [
+    {
+      "name": "Jungle Terror",
+      "description": "A mysterious monster is terrorizing the villagers, investigate the situation before it's too late."
+    },
+    {
+      "name": "Stop the Pirate Raids",
+      "description": "Ambush the pirates to stop them from raiding our villages."
+    },
+    {
+      "name": "Stormrock Village",
+      "description": "Send an squad to Stormrock village, to search for the lost scrolls."
+    },
+    {
+      "name": "Xandor Dock",
+      "description": "Setup palisades around the dock to defend it from the Orc attacks."
+    },
+    {
+      "name": "The Lost Chapter",
+      "description": "There are rumors that many years ago a wizard who was carrying the Book of Runes tore a chapter and threw it in the jungle."
+    },
+    {
+      "name": "Ambush in the Trees",
+      "description": "Pirates steal wood from the lumberjacks to build their ships. Set an ambush in the trees and wait for them."
+    },
+    {
+      "name": "Mountain Springs",
+      "description": "Send an expedition team to search for mountain springs."
+    },
+    {
+      "name": "Cursed Bay",
+      "description": "Find the Scrolls of Power that are lying in the seabed of the Cursed Bay."
+    },
+    {
+      "name": "Dragon's Cave",
+      "description": "Villagers spotted a dragon's cave. Find out if he is hostile."
+    },
+    {
+      "name": "Stormspire Accident",
+      "description": "Stormspire wizards accidentally summoned a strange creature from the nether realm. Find out what it is."
+    },
+    {
+      "name": "Recruit Soldiers",
+      "description": "Go and scout for new recruits for our army."
+    },
+    {
+      "name": "Visit the Abbey",
+      "description": "Visit the old library of Maplemere's abbey to seek deeper knowledge."
+    },
+    {
+      "name": "Riverside",
+      "description": "Crocodiles are attacking the cows at the riverside. Help the villages setup fences."
+    },
+    {
+      "name": "Calamindor Ruins",
+      "description": "After Calamindor was burned to the ground, Theresa is organizing arena fights in the old town hall. Make sure everyone is safe."
+    },
+    {
+      "name": "Talk To The Farmers",
+      "description": "Our farmers are worried about the war, talk to them so they can go back to work."
+    },
+    {
+      "name": "North Sea",
+      "description": "Send a ship to the north sea and look for possible threats."
+    },
+    {
+      "name": "Lake's Terror",
+      "description": "A monster is terrorizing fishermen at the lake. Eliminate the threat."
+    },
+    {
+      "name": "Irongard's Harbor",
+      "description": "Irongard's harbor is under naval blockade. Break the blockade so that our merchant ships travel again."
+    },
+    {
+      "name": "Tipsy Wisp Tavern",
+      "description": "The notorious dwarfs' tavern is often under bandit attack, establish a patrol to protect the citizens."
+    },
+    {
+      "name": "The Hombor King",
+      "description": "The king of Hombor needs our help, send a diplomat to discuss with him."
+    },
+    {
+      "name": "Dark Cavern",
+      "description": "There are strange voices coming from the depths of the cavern. Go in there and investigate them."
+    },
+    {
+      "name": "Snow Wolves",
+      "description": "Snow wolves are very powerful in war, tame them and they will crush your enemies in battle."
+    },
+    {
+      "name": "Visit the Northern Tribes",
+      "description": "There are numerous tribes in the north, visit them to maintain their allegiance to the king."
+    },
+    {
+      "name": "Expose the Spy",
+      "description": "A spy has infiltrated Hombor. Find him and expose him."
+    },
+    {
+      "name": "Southern Island",
+      "description": "A dwarf' expedition squad went missing in the southern island. Find them and rescue them."
+    },
+    {
+      "name": "Frostfire Gorge",
+      "description": "Frostfire Gorge was always a hard place to cross. Rumors say there is a dragon protecting something there."
+    },
+    {
+      "name": "Moonglen's Festival",
+      "description": "Establish a guard for the duration of the Moonglen festival."
+    },
+    {
+      "name": "Silverwood's Militia",
+      "description": "The Silverwood militia asked you to train them. Teach them how to protect their land."
+    },
+    {
+      "name": "Dark River",
+      "description": "Find the source of magic at the dark river."
+    },
+    {
+      "name": "Forest Rangers",
+      "description": "Join the forest rangers and attack the bandits' camp."
+    },
+    {
+      "name": "Protect The Shore",
+      "description": "Orcs are trying to invade Silverwood from the sea. Send the navy to stop them."
+    },
+    {
+      "name": "Find The Librarian",
+      "description": "A librarian from Irongard went missing in the forest. Find him and help him return to his family."
+    },
+    {
+      "name": "Collect The Bounty",
+      "description": "A monster emerges every night and wreaks havoc in Silverwood. There is a bounty for the one that will stop it."
+    },
+    {
+      "name": "The Resistance of Goldfell",
+      "description": "The citizens of Goldfell still resist the Orc occupation. Send some soldiers to assist them."
+    },
+    {
+      "name": "Protect The Fishermen",
+      "description": "The Orc' ships are attacking our fishermen. Protect them at all costs."
+    },
+    {
+      "name": "Confront The Orcs",
+      "description": "Orcs are constantly causing trouble to our people. Take revenge by attacking an outpost on their land."
+    },
+    {
+      "name": "Escort the Merchants",
+      "description": "Even war cannot stop the trade. Escort the merchant convoy through the enemy territory."
+    },
+    {
+      "name": "The Pit",
+      "description": "Join the fight in the pit and beat the champion of the Orcs."
+    },
+    {
+      "name": "The Port of Thal Badur",
+      "description": "Go to the port of Thal Badur and find out what the orcs are planning."
+    },
+    {
+      "name": "Sea Monsters",
+      "description": "Send a ship to look for sea monsters."
+    },
+    {
+      "name": "Orc Lieutenant",
+      "description": "An Orc lieutenant has been spotted out of their capital. Set an ambush to interrogate him."
+    },
+    {
+      "name": "Open Sea",
+      "description": "Send a warship for patrol in the open sea."
+    },
+    {
+      "name": "Explore Hinterlands",
+      "description": "Very little is known about this area. Explore it."
+    },
+    {
+      "name": "Enemy Border",
+      "description": "It's best to know when the enemy is mobilizing. Sent a scout to the enemy border to check for anything unusual."
+    },
+    {
+      "name": "Defend Mythshore",
+      "description": "Evil creatures are attacking our naval outpost. Defend Mythshore and send them back to the underworld."
+    },
+    {
+      "name": "Search The Shipwreck",
+      "description": "These rocks are a death trap during a storm. Search the shipwreck and retrieve anything of value."
+    },
+    {
+      "name": "Close The Portal",
+      "description": "Someone opened the portal that brings evil creatures to our land. Send a squad of wizards to close it immediately."
+    },
+    {
+      "name": "Train Elf Archers",
+      "description": "Help the Elves to train their archers. We need all the help we can get for the next battle."
+    },
+    {
+      "name": "Library of Talamer",
+      "description": "Escort a scholar to the ancient library of Talamer."
+    },
+    {
+      "name": "Border Patrol",
+      "description": "The mountains of Celenis form a physical wall but you can never be safe enough. Establish a border patrol there."
+    },
+    {
+      "name": "Watchtower",
+      "description": "Build a watchtower to watch ships' movement at the north of Talamer."
+    },
+    {
+      "name": "Underwater Treasures",
+      "description": "Use Elven magic that allows underwater breathing and explore the seabed."
+    },
+    {
+      "name": "Chase the Monster",
+      "description": "A flying monster is hiding in the forest. Capture it before it kills anyone."
+    },
+    {
+      "name": "Ships on Fire",
+      "description": "Our merchant ships are under attack by a dragon. Stop him before it's too late."
+    },
+    {
+      "name": "Trade Route",
+      "description": "Perform a patrol in the trade route to make sure it's free of pirates."
+    },
+    {
+      "name": "Free The Prisoners",
+      "description": "The Undead have raided a village in Silverwood and captured prisoners. Send a squad to free them."
+    },
+    {
+      "name": "Mission To Bayshire",
+      "description": "Bayshire was once full of life. Investigate what happens in that area."
+    },
+    {
+      "name": "Retrieve Water Sample",
+      "description": "Since the invasion, water in Dreadland is corrupted by the dark powers. Retrieve a sample for our labs."
+    },
+    {
+      "name": "Firestone Power",
+      "description": "Assemble a team to gather Firestones and study the mystical power of the Undead."
+    },
+    {
+      "name": "Search For Survivors",
+      "description": "Recently a ship sank at the rocks of the north Dreadland. Search for survivors before the Undead find them."
+    },
+    {
+      "name": "Dreadland Shore",
+      "description": "A ship that was carrying Scrolls of Power has sunk to a shore in Dreadland. Retrieve the scrolls before the Undead find them."
+    },
+    {
+      "name": "Hydra",
+      "description": "A hydra is attacking ships passing near Trinity Islands. Eliminate the threat."
+    },
+    {
+      "name": "Dragon Island",
+      "description": "An exploration team was attacked by a dragon. Make sure this won't happen again."
+    },
+    {
+      "name": "Pirate Cove",
+      "description": "We have discovered a pirate cove in the Trinity Islands. Attack them when they least expect it."
+    }
+  ],
+  "ranks": [
+    "Champion",
+    "Lieutenant",
+    "Centurion",
+    "Commander",
+    "General",
+    "Warlord",
+    "Hero",
+    "Vanquisher",
+    "Conqueror"
+  ],
+  "ui_images": [
+    {
+      "name": "Map icon",
+      "description": null,
+      "image": "ui/map_icon.png",
+      "game_sprite": "mapIcon"
+    },
+    {
+      "name": "Squads",
+      "description": "Squads are required to start missions on the map.",
+      "image": "ui/squads.png",
+      "game_sprite": "squadsIcon"
+    },
+    {
+      "name": "Honor",
+      "description": "Determines your rank in the map and increases health, damage and armor of all heroes and guardians.",
+      "image": "ui/honor.png",
+      "game_sprite": "honorIcon128"
+    },
+    {
+      "name": "World map left",
+      "description": null,
+      "image": "ui/world_map_left.png",
+      "game_sprite": "worldmapLeft"
+    },
+    {
+      "name": "World map right",
+      "description": null,
+      "image": "ui/world_map_right.png",
+      "game_sprite": "worldmapRight"
+    },
+    {
+      "name": "World map tile",
+      "description": null,
+      "image": "ui/world_map_tile.png",
+      "game_sprite": "worldMapTile"
+    },
+    {
+      "name": "Silver mission stars",
+      "description": "Silver Missions require twice as many squads to complete, but in return grant you double rewards.",
+      "image": "ui/silver_mission_stars.png",
+      "game_sprite": "silverMissionStars"
+    },
+    {
+      "name": "Mission frame",
+      "description": null,
+      "image": "ui/mission_frame.png",
+      "game_sprite": "missionFrame"
+    },
+    {
+      "name": "Mission frame active",
+      "description": null,
+      "image": "ui/mission_frame_active.png",
+      "game_sprite": "missionFrameActive"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# Currencies (from game files)
+
+Generated from the game localization; the hand-written currencies.md and your existing images are kept as-is.
+
+- Strange dust - Upgrade your guardians at the magic quarter. `[strange_dust.png]`
+- Void crystal - Enchant the gear of your heroes in the hall of heroes. `[void_crystal.png]`
+- Gem - This is the most valuable currency. Use it at the shop or to speed up timers. `[gem.png]`
+- Prestige token - Activates the epic prestige in the temple of eternals. `[prestige_token.png]`
+- Honor - Determines your rank in the map and increases health, damage and armor of all heroes and guardians. `[honor.png]`
+- Meteorite - Use it for meteorite research in the library and to unlock gear tiers 2 and 3. `[meteorite.png]`
+- Exotic coin - Buy the exotic upgrades of the exotic merchant. `[exotic_coin.png]`
+- Emblem of courage - Exchange it for gear chests in the exotic merchant. `[emblem_of_courage.png]`
+- Dragon blood - Conduct experiments or transmute gear chests at the alchemist. `[dragon_blood.png]`
+- Guild coin - Donate it to the guild bank. The guild leader and the officers can use it to upgrade the tree of life and the arcane crystal. `[guild_coin.png]`
+- Game token - Play at the tavern and redeem rewards. `[game_token.png]`
+- Luck - Determines your luck level in the tavern. `[luck.png]`
+- Beer - Exchange it for game tokens in the tavern market. `[beer.png]`
+- Golden key - Upgrade the rarity of your ancient artifacts in the tavern or exchange it for amulets in the shop. `[golden_key.png]`
+- Expedition token - Upgrade your personal tree of life and your war machines. You can also use it to buy various items in the guild shop. `[expedition_token.png]`
+- Pickaxe - Damage the arcane crystal with it. `[pickaxe.png]`
+- Arcane crystal - Awaken your heroes with it. `[arcane_crystal.png]`
+- Ethereal shards - Enchant the jewels of your heroes in the hall of heroes. `[ethereal_shards.png]`
+- Emblem of valor - Exchange it for jewel chests in the exotic merchant. `[emblem_of_valor.png]`
+- Elixir of life - Transmute jewel chests at the alchemist. `[elixir_of_life.png]`
+- Blueprints - Use them to upgrade the attributes of the war machines at the engineer. `[blueprints.png]`
+- Gold - Use gold to buy upgrades. `[gold.png]`
+- Firestones - Firestones increase all gold earnings. `[firestones.png]`
+- Squads - Squads are required to start missions on the map. `[squads.png]`
+- Mystery box - Open it to redeem rewards. `[mystery_box.png]`
+- Campaign stars - Increases your campaign level and unlocks new daily missions. `[campaign_stars.png]`
+- Contract - Recruit mercenaries to fight on your side, at the pirate ship. Also use it to increase the rarity of your heroes and guardians. `[contract.png]`
+- Emblem of brotherhood - Exchange it for celestial chests in the exotic merchant. `[emblem_of_brotherhood.png]`
+- Star essence - Transmute celestial chests at the alchemist. `[star_essence.png]`
+- Orb of light - Upgrade the attributes of your guardians for the chaos rift. `[orb_of_light.png]`
+- Dark rune - Exchange it for tomes of power. `[dark_rune.png]`
+- Cobra key - Use it to upgrade the rarity of your beasts.
+- Scarab - Determines your level in the scarab's game. `[scarab.png]`
+- Nobles token - You can own at most 10 noble's tokens. At the end of each day your noble's tokens will recharge to 10. `[nobles_token.png]`
+- Pharaohs token - You can use pharaoh's tokens to play on the scarab's game once your noble's tokens are depleted. `[pharaohs_token.png]`
+- Ancient coin - Use it to open pharaoh's vault and redeem rewards. `[ancient_coin.png]`
+- Soul ember - Use it to upgrade your beasts. `[soul_ember.png]`
+- Twilight hourglass - Use it to upgrade your ancient artifacts. `[twilight_hourglass.png]`
+- Spirit - Contributes to the spirit level of your guild. `[spirit.png]`

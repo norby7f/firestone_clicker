@@ -1,0 +1,318 @@
+{
+  "title": "Library (Firestone & meteorite research)",
+  "info": [
+    "Firestones is the prestige currency, each Firestone increases your total gold earnings by the Firestone effect. There are also other functions of the Firestones as you will find out later on.",
+    "Meteorites are falling from the sky every 60 seconds. You can spend the meteorites for Meteorite Researches in the library or anywhere else in the game that is required (e.g. Unlocking gear tiers).",
+    "Names, descriptions and icons below come from the game's localization and sprites. Tree layouts (which research is in which Firestone tree, max levels, effects, unlock rules, durations) are server-side and come from the community wiki: see firestone_trees.md / firestone_trees.json."
+  ],
+  "items": [
+    {
+      "name": "Attribute damage",
+      "description": "Increases the damage attribute of all heroes. This is the amount of health enemies lose when you hit them.",
+      "image": "attribute_damage.png",
+      "game_sprite": "attributeDamagex128",
+      "key": "cat1/attribute_damage_"
+    },
+    {
+      "name": "Attribute health",
+      "description": "Increases the health attribute of all heroes. The damage your heroes can withstand before they die.",
+      "image": "attribute_health.png",
+      "game_sprite": "attributeHealthx128",
+      "key": "cat1/attribute_health_"
+    },
+    {
+      "name": "Attribute armor",
+      "description": "Increases the armor attribute of all heroes. Reduces the amount of damage your heroes take from enemy attacks.",
+      "image": "attribute_armor.png",
+      "game_sprite": "attributeArmorx128",
+      "key": "cat1/attribute_armor_"
+    },
+    {
+      "name": "Weak boss",
+      "description": "Reduces the health of all boss enemies",
+      "image": "weak_boss.png",
+      "game_sprite": "exposeWeaknessx128",
+      "key": "cat1/weak_boss_"
+    },
+    {
+      "name": "Weak enemy",
+      "description": "Reduces the health of all non boss enemies",
+      "image": "weak_enemy.png",
+      "game_sprite": "weaklingsx128",
+      "key": "cat1/weak_enemy_"
+    },
+    {
+      "name": "Hero level up cost",
+      "description": "Reduces the gold cost that heroes need to level up",
+      "image": "hero_level_up_cost.png",
+      "game_sprite": "heroLevelUpCostx128",
+      "key": "cat1/hero_level_up_cost_"
+    },
+    {
+      "name": "Raining gold",
+      "description": "Increases all gold earnings (wiki)",
+      "image": "raining_gold.png",
+      "game_sprite": "rainingGoldx128",
+      "key": "cat1/raining_gold_"
+    },
+    {
+      "name": "Medal of honor",
+      "description": "Increases the honor effect",
+      "image": "medal_of_honor.png",
+      "game_sprite": "medalOfHonorx128",
+      "key": "cat1/medal_of_honor_"
+    },
+    {
+      "name": "Firestone effect",
+      "description": "Increases the firestone effect",
+      "image": "firestone_effect.png",
+      "game_sprite": "firestoneEffectx128",
+      "key": "cat1/firestone_effect_"
+    },
+    {
+      "name": "Scroll of speed effect",
+      "description": "Increases the effect of the scroll of speed",
+      "image": "scroll_of_speed_effect.png",
+      "game_sprite": "scrollOfSpeedx128",
+      "key": "cat1/scroll_of_speed_effect_"
+    },
+    {
+      "name": "Scroll of damage effect",
+      "description": "Increases the effect of the scroll of damage",
+      "image": "scroll_of_damage_effect.png",
+      "game_sprite": "scrollOfDamagex128",
+      "key": "cat1/scroll_of_damage_effect_"
+    },
+    {
+      "name": "Scroll of health effect",
+      "description": "Increases the effect of the scroll of health",
+      "image": "scroll_of_health_effect.png",
+      "game_sprite": "scrollOfHealthx128",
+      "key": "cat1/scroll_of_health_effect_"
+    },
+    {
+      "name": "All main attributes",
+      "description": "Increases all main attributes of all heroes and guardians",
+      "image": "all_main_attributes.png",
+      "game_sprite": "allAtributesx128",
+      "key": "cat1/all_main_attributes_"
+    },
+    {
+      "name": "Skip stage",
+      "description": "Increases the chance to skip a stage",
+      "image": "skip_stage.png",
+      "game_sprite": "skipStagex128",
+      "key": "cat1/skip_stage_"
+    },
+    {
+      "name": "Skip wave",
+      "description": "Increases the chance to skip a wave that doesn't have a boss",
+      "image": "skip_wave.png",
+      "game_sprite": "skipWavex128",
+      "key": "cat1/skip_wave_"
+    },
+    {
+      "name": "Tank specialization",
+      "description": "Increases all the main attributes of heroes with tank specialization",
+      "image": "tank_specialization.png",
+      "game_sprite": "tankSpecx128",
+      "key": "cat1/tank_specialization_"
+    },
+    {
+      "name": "Damage specialization",
+      "description": "Increases all the main attributes of heroes with damage specialization",
+      "image": "damage_specialization.png",
+      "game_sprite": "damageSpecx128",
+      "key": "cat1/damage_specialization_"
+    },
+    {
+      "name": "Healer specialization",
+      "description": "Increases all the main attributes of heroes with healer specialization",
+      "image": "healer_specialization.png",
+      "game_sprite": "healerSpecx128",
+      "key": "cat1/healer_specialization_"
+    },
+    {
+      "name": "Fist fight",
+      "description": "Increases all the main attributes of heroes with melee attack style",
+      "image": "fist_fight.png",
+      "game_sprite": "fistFightx128",
+      "key": "cat1/fist_fight_"
+    },
+    {
+      "name": "Precision",
+      "description": "Increases all the main attributes of heroes with ranged attack style",
+      "image": "precision.png",
+      "game_sprite": "precisionx128",
+      "key": "cat1/precision_"
+    },
+    {
+      "name": "Magic spells",
+      "description": "Increases all the main attributes of heroes with spellcaster attack style",
+      "image": "magic_spells.png",
+      "game_sprite": "magicSpellsx128",
+      "key": "cat1/magic_spells_"
+    },
+    {
+      "name": "Rage heroes",
+      "description": "Increases all the main attributes of heroes with rage resource",
+      "image": "rage_heroes.png",
+      "game_sprite": "rageHeroesx128",
+      "key": "cat1/rage_heroes_"
+    },
+    {
+      "name": "Mana heroes",
+      "description": "Increases all the main attributes of heroes with mana resource",
+      "image": "mana_heroes.png",
+      "game_sprite": "manaHeroesx128",
+      "key": "cat1/mana_heroes_"
+    },
+    {
+      "name": "Energy heroes",
+      "description": "Increases all the main attributes of heroes with energy resource",
+      "image": "energy_heroes.png",
+      "game_sprite": "energyHeroesx128",
+      "key": "cat1/energy_heroes_"
+    },
+    {
+      "name": "Prestigious",
+      "description": "Increases the Firestones you earn after every prestige",
+      "image": "prestigious.png",
+      "game_sprite": "prestigiousx128",
+      "key": "cat1/prestigious_"
+    },
+    {
+      "name": "Powerless boss",
+      "description": "Reduces the damage of all boss enemies",
+      "image": "powerless_boss.png",
+      "game_sprite": "powerlessBossx128",
+      "key": "cat1/powerless_boss_"
+    },
+    {
+      "name": "Powerless enemy",
+      "description": "Reduces the damage of all non boss enemies",
+      "image": "powerless_enemy.png",
+      "game_sprite": "powerlessEnemyx128",
+      "key": "cat1/powerless_enemy_"
+    },
+    {
+      "name": "Meteorite research",
+      "description": "Unlocks meteorite researches",
+      "image": "meteorite_research.png",
+      "game_sprite": "meteoriteResearch",
+      "key": "cat1/meteorite_research_"
+    },
+    {
+      "name": "Guardian power",
+      "description": "Increases the damage of all guardians",
+      "image": "guardian_power.png",
+      "game_sprite": "guardianPowerx128",
+      "key": "cat1/guardian_power_"
+    },
+    {
+      "name": "Projectiles",
+      "description": "Increases all the main attributes of ranged and spellcaster heroes",
+      "image": "projectiles.png",
+      "game_sprite": "projectilesx128",
+      "key": "cat1/projectiles_"
+    },
+    {
+      "name": "Critical loot Bonus",
+      "description": "Increases the gold that enemies drop on critical loot",
+      "image": "critical_loot_bonus.png",
+      "game_sprite": "criticalLootBonusx128",
+      "key": "cat1/critical_loot_bonus_"
+    },
+    {
+      "name": "Critical loot Chance",
+      "description": "Increases the chance for enemies to drop more gold",
+      "image": "critical_loot_chance.png",
+      "game_sprite": "criticalLootChancex128",
+      "key": "cat1/critical_loot_chance_"
+    },
+    {
+      "name": "Meteorite storm",
+      "description": "Increases the chance of 2 meteorites hitting the ground instead of 1",
+      "image": null,
+      "key": "cat1/meteorite_storm_"
+    },
+    {
+      "name": "Intense training",
+      "description": "Reduces the training cooldown of all guardians",
+      "image": "intense_training.png",
+      "game_sprite": "trainerSkillx128",
+      "key": "cat1/intense_training"
+    },
+    {
+      "name": "Mission planning",
+      "description": "Reduces the duration of all world map missions",
+      "image": "mission_planning.png",
+      "game_sprite": "expeditionerx128",
+      "key": "cat1/mission_planning_"
+    },
+    {
+      "name": "Leadership",
+      "description": "Increases all the main attributes of the leader",
+      "image": "leadership.png",
+      "game_sprite": "leadershipx128",
+      "key": "cat1/leadership_"
+    },
+    {
+      "name": "Team bonus",
+      "description": "Increases all the main attributes of the non-leader characters",
+      "image": "team_bonus.png",
+      "game_sprite": "teamBonusx128",
+      "key": "cat1/team_bonus_"
+    },
+    {
+      "name": "Meteorite hunter",
+      "description": "Increases the chance to get 100% more meteorites from the miner",
+      "image": "meteorite_hunter.png",
+      "game_sprite": "meteoriteHunterx128",
+      "key": "cat4/meteorite_hunter_"
+    }
+  ],
+  "ui_images": [
+    {
+      "name": "Firestone research",
+      "description": null,
+      "image": "ui/firestone_research.png",
+      "game_sprite": "firestoneResearch"
+    },
+    {
+      "name": "Firestone researches",
+      "description": null,
+      "image": "ui/firestone_researches.png",
+      "game_sprite": "firestoneResearches"
+    },
+    {
+      "name": "Meteorite researches",
+      "description": null,
+      "image": "ui/meteorite_researches.png",
+      "game_sprite": "meteoriteResearches"
+    },
+    {
+      "name": "Library left",
+      "description": null,
+      "image": "ui/library_left.png",
+      "game_sprite": "libraryLeft"
+    },
+    {
+      "name": "Library right",
+      "description": null,
+      "image": "ui/library_right.png",
+      "game_sprite": "libraryRight"
+    },
+    {
+      "name": "Firestone",
+      "description": null,
+      "image": "ui/firestone.png",
+      "game_sprite": "firestone128"
+    },
+    {
+      "name": "Meteorite",
+      "description": null,
+      "image": null
+    }
+  ]
+}

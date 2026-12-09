@@ -1,0 +1,86 @@
+{
+  "title": "War machines",
+  "info": [
+    "Use them to upgrade the attributes of the war machines at the engineer.",
+    "The engineer bonus increases all the main attributes of all the war machines.",
+    "The chance to trigger the ability of the war machine"
+  ],
+  "items": [
+    {
+      "name": "Goliath",
+      "description": "Restores {0}% of your maximum health.",
+      "image": "goliath.png",
+      "game_sprite": "goliath164"
+    },
+    {
+      "name": "Fortress",
+      "description": "Fires cannonballs at 2 random war machines that deal {0}% of its damage.",
+      "image": "fortress.png",
+      "game_sprite": "fortress164"
+    },
+    {
+      "name": "Thunderclap",
+      "description": "Electrifies 3 random war machines for {0}% of its damage.",
+      "image": "thunderclap.png",
+      "game_sprite": "thunderclap164"
+    },
+    {
+      "name": "Firecracker",
+      "description": "Throws a fireball that deals {0}% of its damage.",
+      "image": "firecracker.png",
+      "game_sprite": "fireCracker164"
+    },
+    {
+      "name": "Aegis",
+      "description": "Activates an energy beam that deals {0}% of its damage.",
+      "image": "aegis.png",
+      "game_sprite": "aegis164"
+    },
+    {
+      "name": "Judgement",
+      "description": "Launches rockets that deal {0}% of its damage to all enemy war machines.",
+      "image": "judgement.png",
+      "game_sprite": "judgement164"
+    },
+    {
+      "name": "Curator",
+      "description": "Heals the ally war machine with the lowest percentage of health for {0}% of its damage.",
+      "image": "curator.png",
+      "game_sprite": "curator164"
+    },
+    {
+      "name": "Sentinel",
+      "description": "Heals all your war machines for {0}% of its damage.",
+      "image": "sentinel.png",
+      "game_sprite": "sentinel164"
+    },
+    {
+      "name": "Harvester",
+      "description": "Attacks the last 2 war machines in the enemy formation with an energy beam that deals {0}% of its damage.",
+      "image": null
+    },
+    {
+      "name": "Talos",
+      "description": "Launches a rocket that deals {0}% of its damage.",
+      "image": "talos.png",
+      "game_sprite": "talos164"
+    },
+    {
+      "name": "Earthshatter",
+      "description": "Slams the ground and causes an earthquake that deals {0}% of its damage to all enemy war machines.",
+      "image": "earthshatter.png",
+      "game_sprite": "earthshatter164"
+    },
+    {
+      "name": "Cloudfist",
+      "description": "Launches a rocket that deals {0}% of its damage.",
+      "image": null
+    },
+    {
+      "name": "Hunter",
+      "description": "Heals 2 random ally war machines for {0}% of its damage.",
+      "image": "hunter.png",
+      "game_sprite": "hunter164"
+    }
+  ]
+}

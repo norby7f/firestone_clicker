@@ -1,0 +1,42 @@
+# Firestone Clicker navigation config.
+#
+# Button positions are fractions of the game canvas: [x, y], with [0, 0] = top-left corner and
+# [1, 1] = bottom-right. They were measured on Kongregate (1600x900 canvas) and stay valid at any
+# canvas size as long as it's 16:9.
+# To add a button: hover it in the game and press Ctrl+Alt+P - its [x, y] is copied to the clipboard.
+#
+# The running app doesn't pick up edits; restart it after changing this file.
+
+[timing]
+hover = 0.3        # seconds between moving onto a button and clicking it (the game ignores clicks without hover)
+after_click = 2.5  # seconds to wait after each click for the next screen to open
+
+[buttons]
+# Main screen (right-hand column)
+town = [0.967, 0.197]
+map = [0.967, 0.313]
+guild = [0.967, 0.436]
+
+# Close (X) button, top-right of every full-screen panel (Town, Guild, Map, Oracle, Alchemist, Library).
+# Popups (e.g. Guild expeditions) close too, since this spot is outside them.
+# Careful: on the main screen this spot is the game's Settings gear - don't add an extra exit to a route.
+exit = [0.958, 0.053]
+
+# Town
+oracle = [0.534, 0.889]
+alchemist = [0.2375, 0.85]
+library = [0.141, 0.684]
+
+# Oracle (left-hand tab column)
+rituals = [0.426, 0.398]
+
+# Guild
+expeditions = [0.128, 0.453]
+
+# Each route clicks its buttons in order, starting from the main screen.
+[routes]
+Oracle = ["town", "oracle", "rituals", "exit", "exit"]
+Alchemist = ["town", "alchemist", "exit", "exit"]
+Library = ["town", "library", "exit", "exit"]
+Map = ["map", "exit"]
+Expeditions = ["guild", "expeditions", "exit", "exit"]

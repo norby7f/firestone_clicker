@@ -1,0 +1,33 @@
+# Self-contained toolchain (uv.exe, managed Python, cache, PyInstaller work dir)
+.tools/
+.venv/
+
+# Extracted game client dump (publisher's sprites/localization) and wiki dumps:
+# local only, never published. Keep just the extraction scripts.
+raw_data/**
+!raw_data/**/
+!raw_data/game_extract/scripts/**
+raw_data/**/__pycache__/
+
+# Build output
+dist/
+build/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local / secrets
+.env
+*.log
+.claude/settings.local.json
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

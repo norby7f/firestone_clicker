@@ -1,0 +1,280 @@
+{
+  "title": "Currencies (from game files)",
+  "info": [
+    "Generated from the game localization; the hand-written currencies.md and your existing images are kept as-is."
+  ],
+  "items": [
+    {
+      "name": "Strange dust",
+      "description": "Upgrade your guardians at the magic quarter.",
+      "image": "strange_dust.png",
+      "game_sprite": "strangeDustIcon128",
+      "key": "cat5/strange_dust_desc_"
+    },
+    {
+      "name": "Void crystal",
+      "description": "Enchant the gear of your heroes in the hall of heroes.",
+      "image": "void_crystal.png",
+      "game_sprite": "voidCrystalIcon128",
+      "key": "cat5/void_crystal_desc_"
+    },
+    {
+      "name": "Gem",
+      "description": "This is the most valuable currency. Use it at the shop or to speed up timers.",
+      "image": "gem.png",
+      "game_sprite": "gemIcon128",
+      "key": "cat5/gem_desc_"
+    },
+    {
+      "name": "Prestige token",
+      "description": "Activates the epic prestige in the temple of eternals.",
+      "image": "prestige_token.png",
+      "game_sprite": "epicPrestigeToken128",
+      "key": "cat5/prestige_token_desc_"
+    },
+    {
+      "name": "Honor",
+      "description": "Determines your rank in the map and increases health, damage and armor of all heroes and guardians.",
+      "image": "honor.png",
+      "game_sprite": "honorIcon128",
+      "key": "cat5/honor_desc_"
+    },
+    {
+      "name": "Meteorite",
+      "description": "Use it for meteorite research in the library and to unlock gear tiers 2 and 3.",
+      "image": "meteorite.png",
+      "game_sprite": "meteoriteIcon128",
+      "key": "cat5/meteorite_desc_"
+    },
+    {
+      "name": "Exotic coin",
+      "description": "Buy the exotic upgrades of the exotic merchant.",
+      "image": "exotic_coin.png",
+      "game_sprite": "exoticCoin128",
+      "key": "cat5/exotic_coin_desc_"
+    },
+    {
+      "name": "Emblem of courage",
+      "description": "Exchange it for gear chests in the exotic merchant.",
+      "image": "emblem_of_courage.png",
+      "game_sprite": "emblemOfCourageICon128",
+      "key": "cat5/emblem_of_courage_desc_"
+    },
+    {
+      "name": "Dragon blood",
+      "description": "Conduct experiments or transmute gear chests at the alchemist.",
+      "image": "dragon_blood.png",
+      "game_sprite": "dragonBlood128",
+      "key": "cat5/dragon_blood_desc_"
+    },
+    {
+      "name": "Guild coin",
+      "description": "Donate it to the guild bank. The guild leader and the officers can use it to upgrade the tree of life and the arcane crystal.",
+      "image": "guild_coin.png",
+      "game_sprite": "guildCoin64",
+      "key": "cat5/guild_coin_desc_"
+    },
+    {
+      "name": "Game token",
+      "description": "Play at the tavern and redeem rewards.",
+      "image": "game_token.png",
+      "game_sprite": "gameToken128",
+      "key": "cat5/game_token_desc"
+    },
+    {
+      "name": "Luck",
+      "description": "Determines your luck level in the tavern.",
+      "image": "luck.png",
+      "game_sprite": "luckIcon128",
+      "key": "cat5/luck_desc_"
+    },
+    {
+      "name": "Beer",
+      "description": "Exchange it for game tokens in the tavern market.",
+      "image": "beer.png",
+      "game_sprite": "beer128",
+      "key": "cat5/beer_desc_"
+    },
+    {
+      "name": "Golden key",
+      "description": "Upgrade the rarity of your ancient artifacts in the tavern or exchange it for amulets in the shop.",
+      "image": "golden_key.png",
+      "game_sprite": "goldenKey128",
+      "key": "cat5/golden_key_desc_"
+    },
+    {
+      "name": "Expedition token",
+      "description": "Upgrade your personal tree of life and your war machines. You can also use it to buy various items in the guild shop.",
+      "image": "expedition_token.png",
+      "game_sprite": "expeditionToken128",
+      "key": "cat5/expedition_token_desc_"
+    },
+    {
+      "name": "Pickaxe",
+      "description": "Damage the arcane crystal with it.",
+      "image": "pickaxe.png",
+      "game_sprite": "pickaxe128",
+      "key": "cat5/pickaxe_desc_"
+    },
+    {
+      "name": "Arcane crystal",
+      "description": "Awaken your heroes with it.",
+      "image": "arcane_crystal.png",
+      "game_sprite": "arcaneCrystal128",
+      "key": "cat5/arcane_crystal_desc_"
+    },
+    {
+      "name": "Ethereal shards",
+      "description": "Enchant the jewels of your heroes in the hall of heroes.",
+      "image": "ethereal_shards.png",
+      "game_sprite": "etherealShard128",
+      "key": "cat5/ethereal_shards_desc_"
+    },
+    {
+      "name": "Emblem of valor",
+      "description": "Exchange it for jewel chests in the exotic merchant.",
+      "image": "emblem_of_valor.png",
+      "game_sprite": "emblemOfValor128",
+      "key": "cat5/emblem_of_valor_desc_"
+    },
+    {
+      "name": "Elixir of life",
+      "description": "Transmute jewel chests at the alchemist.",
+      "image": "elixir_of_life.png",
+      "game_sprite": "elixirOfLife128",
+      "key": "cat5/elixir_of_life_desc_"
+    },
+    {
+      "name": "Blueprints",
+      "description": "Use them to upgrade the attributes of the war machines at the engineer.",
+      "image": "blueprints.png",
+      "game_sprite": "blueprint_128x128",
+      "key": "cat5/blueprints_desc_"
+    },
+    {
+      "name": "Gold",
+      "description": "Use gold to buy upgrades.",
+      "image": "gold.png",
+      "game_sprite": "gold100",
+      "key": "cat5/gold_desc_"
+    },
+    {
+      "name": "Firestones",
+      "description": "Firestones increase all gold earnings.",
+      "image": "firestones.png",
+      "game_sprite": "firestone128",
+      "key": "cat5/firestones_desc_"
+    },
+    {
+      "name": "Squads",
+      "description": "Squads are required to start missions on the map.",
+      "image": "squads.png",
+      "game_sprite": "squadsIcon",
+      "key": "cat5/squads_desc_"
+    },
+    {
+      "name": "Mystery box",
+      "description": "Open it to redeem rewards.",
+      "image": "mystery_box.png",
+      "game_sprite": "mysteryBoxx100",
+      "key": "cat5/mystery_box_desc_"
+    },
+    {
+      "name": "Campaign stars",
+      "description": "Increases your campaign level and unlocks new daily missions.",
+      "image": "campaign_stars.png",
+      "game_sprite": "starCampaignMission",
+      "key": "cat5/campaign_stars_desc_"
+    },
+    {
+      "name": "Contract",
+      "description": "Recruit mercenaries to fight on your side, at the pirate ship. Also use it to increase the rarity of your heroes and guardians.",
+      "image": "contract.png",
+      "game_sprite": "contracts128",
+      "key": "cat5/contract_desc_"
+    },
+    {
+      "name": "Emblem of brotherhood",
+      "description": "Exchange it for celestial chests in the exotic merchant.",
+      "image": "emblem_of_brotherhood.png",
+      "game_sprite": "emblemOfBrotherhood128",
+      "key": "cat5/emblem_of_brotherhood_desc_"
+    },
+    {
+      "name": "Star essence",
+      "description": "Transmute celestial chests at the alchemist.",
+      "image": "star_essence.png",
+      "game_sprite": "starEssence128",
+      "key": "cat5/star_essense_desc"
+    },
+    {
+      "name": "Orb of light",
+      "description": "Upgrade the attributes of your guardians for the chaos rift.",
+      "image": "orb_of_light.png",
+      "game_sprite": "orbOfLight128",
+      "key": "cat6/orb_of_light_desc"
+    },
+    {
+      "name": "Dark rune",
+      "description": "Exchange it for tomes of power.",
+      "image": "dark_rune.png",
+      "game_sprite": "darkRune128",
+      "key": "cat6/dark_rune_desc"
+    },
+    {
+      "name": "Cobra key",
+      "description": "Use it to upgrade the rarity of your beasts.",
+      "image": null,
+      "key": "cat6/cobra_key_desc_"
+    },
+    {
+      "name": "Scarab",
+      "description": "Determines your level in the scarab's game.",
+      "image": "scarab.png",
+      "game_sprite": "scarabIcon128",
+      "key": "cat6/scarab_desc_"
+    },
+    {
+      "name": "Nobles token",
+      "description": "You can own at most 10 noble's tokens. At the end of each day your noble's tokens will recharge to 10.",
+      "image": "nobles_token.png",
+      "game_sprite": "noblesToken128",
+      "key": "cat6/nobles_token_desc_"
+    },
+    {
+      "name": "Pharaohs token",
+      "description": "You can use pharaoh's tokens to play on the scarab's game once your noble's tokens are depleted.",
+      "image": "pharaohs_token.png",
+      "game_sprite": "pharaohsToken128",
+      "key": "cat6/pharaohs_token_desc_"
+    },
+    {
+      "name": "Ancient coin",
+      "description": "Use it to open pharaoh's vault and redeem rewards.",
+      "image": "ancient_coin.png",
+      "game_sprite": "ancientCoin128",
+      "key": "cat6/ancient_coin_desc_"
+    },
+    {
+      "name": "Soul ember",
+      "description": "Use it to upgrade your beasts.",
+      "image": "soul_ember.png",
+      "game_sprite": "soulEmber128",
+      "key": "cat6/soul_ember_desc_"
+    },
+    {
+      "name": "Twilight hourglass",
+      "description": "Use it to upgrade your ancient artifacts.",
+      "image": "twilight_hourglass.png",
+      "game_sprite": "hourglassCurrency128",
+      "key": "cat6/twilight_hourglass_desc_"
+    },
+    {
+      "name": "Spirit",
+      "description": "Contributes to the spirit level of your guild.",
+      "image": "spirit.png",
+      "game_sprite": "spiritLevel128",
+      "key": "cat6/spirit_desc_"
+    }
+  ]
+}
